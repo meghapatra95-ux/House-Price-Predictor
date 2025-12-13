@@ -1,0 +1,2001 @@
+state,city,sqft,bhk,bathrooms,age,floor,price_inr
+Gujarat,Chennai,686,1,3,8,13,7585788
+Tamil Nadu,Udaipur,2458,2,1,16,12,15103437
+Rajasthan,Kozhikode,2961,3,2,35,1,17922511
+Telangana,Bengaluru,2364,1,3,16,13,25222284
+Gujarat,Hubli,4151,1,1,11,3,19377773
+Kerala,Durgapur,3553,2,3,19,12,16252722
+Karnataka,Coimbatore,4936,4,2,2,9,37231966
+Gujarat,Bengaluru,4566,1,2,3,11,47015846
+Rajasthan,Lucknow,1039,1,1,16,5,6577030
+Telangana,Thiruvananthapuram,1701,4,3,36,9,12773228
+Tamil Nadu,Warangal,3559,2,3,14,9,17871797
+Rajasthan,Surat,2577,1,3,32,6,17964841
+Rajasthan,Nashik,4204,4,3,15,11,28017021
+Karnataka,Varanasi,4223,1,1,10,1,21946059
+West Bengal,Delhi NCR,4514,3,2,19,10,56327333
+Telangana,Chennai,3527,5,1,37,7,34602318
+Delhi,Bengaluru,3131,3,3,23,14,33732646
+Rajasthan,Hyderabad,4058,1,3,15,6,35629755
+West Bengal,Warangal,2812,2,2,29,9,14080330
+Delhi,Nashik,2451,5,3,33,7,17804438
+Telangana,Mysuru,3975,3,1,0,14,26184466
+Maharashtra,New Delhi,3045,4,1,23,12,57444462
+Kerala,Mumbai,4166,2,2,23,11,105665313
+West Bengal,Nashik,4064,3,1,8,12,26538729
+Uttar Pradesh,Nagpur,2522,4,1,21,13,15132783
+Maharashtra,Hubli,3092,1,1,11,4,14793176
+Kerala,Mysuru,1997,4,1,16,7,14320430
+Karnataka,Mumbai,3762,3,3,24,2,96133854
+Gujarat,Kochi,4363,3,1,27,6,30246970
+Tamil Nadu,Delhi NCR,1824,1,2,14,6,23096301
+Uttar Pradesh,Hubli,332,4,2,29,2,3532365
+Karnataka,Bengaluru,4325,4,1,26,14,45765333
+Telangana,Nashik,2866,1,2,21,4,17893248
+Karnataka,Hyderabad,3103,4,1,9,8,28689869
+Gujarat,Durgapur,4196,1,2,30,8,17874749
+Telangana,Thiruvananthapuram,4009,2,2,26,13,25805760
+Uttar Pradesh,Pune,1019,3,1,11,8,10307863
+Gujarat,Thiruvananthapuram,4879,2,1,30,8,30545955
+Delhi,New Delhi,1272,5,3,31,1,25569055
+Tamil Nadu,Madurai,4018,5,1,31,2,22579803
+Uttar Pradesh,Kochi,4702,5,1,34,12,33601824
+Delhi,Jaipur,4852,1,3,20,4,30281594
+Kerala,Mysuru,2507,4,1,9,12,17585997
+Uttar Pradesh,Delhi NCR,4726,2,1,15,9,58062272
+Kerala,Mysuru,4620,2,3,6,3,29215310
+Telangana,Ahmedabad,3330,2,1,3,14,24811817
+Delhi,Nagpur,3875,2,1,26,6,20630888
+Tamil Nadu,Udaipur,3416,5,3,24,7,21880641
+Gujarat,Madurai,3585,2,3,30,8,19640155
+Rajasthan,Kozhikode,943,4,2,10,13,7993882
+Karnataka,Varanasi,494,5,1,19,7,5145457
+Maharashtra,Nagpur,4296,2,2,35,3,22522311
+Tamil Nadu,Udaipur,788,1,2,16,6,5571196
+Delhi,Delhi NCR,2504,3,3,10,5,32249958
+Rajasthan,Pune,2957,3,1,29,13,25489573
+Tamil Nadu,Jodhpur,3576,3,1,34,12,18111571
+Delhi,Madurai,1402,5,3,37,10,10338325
+West Bengal,Pune,1541,2,2,21,4,13682334
+West Bengal,Delhi NCR,815,5,3,26,1,12864163
+Kerala,Durgapur,692,4,1,36,14,5301238
+Tamil Nadu,Nagpur,930,1,3,34,13,5973272
+West Bengal,Pune,4016,1,1,3,7,33027522
+Delhi,Jodhpur,2147,3,2,15,8,11774894
+Kerala,Vadodara,2955,3,1,15,2,17751429
+Delhi,Mysuru,1279,3,2,20,7,9605696
+Kerala,Udaipur,4829,2,2,25,6,28186889
+Tamil Nadu,Madurai,3702,4,1,35,5,20681952
+Rajasthan,Varanasi,4171,4,1,18,13,23270148
+Gujarat,Nashik,577,4,2,16,4,5985869
+Uttar Pradesh,New Delhi,532,4,3,25,2,12160678
+Rajasthan,Hyderabad,1852,3,1,21,10,17834094
+Telangana,Kozhikode,3570,1,2,27,6,20585026
+Delhi,Kolkata,2709,3,2,0,5,23705576
+Telangana,Kanpur,3812,4,3,35,2,21230557
+Rajasthan,Jodhpur,325,3,1,36,10,3124325
+Kerala,Howrah,760,4,2,1,7,6611142
+Uttar Pradesh,Chennai,4064,5,3,16,6,39652080
+Uttar Pradesh,Kanpur,3731,1,2,39,12,19723815
+Maharashtra,Jodhpur,3783,5,1,37,11,19842369
+Uttar Pradesh,Howrah,2294,2,3,20,9,13266874
+Gujarat,Madurai,790,3,2,8,11,6112407
+Uttar Pradesh,Durgapur,1372,2,3,12,10,7388283
+Rajasthan,Howrah,3473,3,1,10,5,19028338
+Maharashtra,Madurai,515,5,3,15,9,5851289
+Rajasthan,Mysuru,2023,4,1,15,9,14587967
+Rajasthan,Vadodara,1892,4,2,1,13,13274982
+Karnataka,Nagpur,2906,3,1,7,1,16403173
+Maharashtra,Howrah,458,4,2,12,5,4729367
+Rajasthan,Hyderabad,3613,5,2,16,9,34028542
+Karnataka,Jodhpur,3141,4,1,38,7,16501170
+Karnataka,Thiruvananthapuram,2076,5,2,23,6,15343486
+Maharashtra,Surat,2352,2,3,2,6,17316684
+Telangana,Mysuru,2595,5,2,29,11,18694209
+Kerala,Udaipur,1996,1,1,12,7,11964055
+Gujarat,New Delhi,3293,1,3,18,1,60180421
+Kerala,Vadodara,2769,1,3,6,4,16657060
+Uttar Pradesh,Mysuru,2246,3,2,8,13,15898107
+Gujarat,Lucknow,4109,3,2,18,1,24526573
+Uttar Pradesh,Madurai,3083,3,1,39,6,16978535
+Rajasthan,Mumbai,3944,5,3,21,14,101864935
+Delhi,Kanpur,2800,3,1,17,13,16019864
+Maharashtra,Jaipur,3945,2,2,22,4,25125830
+Gujarat,Vadodara,2945,1,3,1,1,17201028
+Gujarat,Delhi NCR,2649,5,1,10,9,34737811
+Rajasthan,Udaipur,2232,1,1,30,12,13260931
+Telangana,Ahmedabad,3594,3,1,32,4,26915757
+Karnataka,Mysuru,2057,5,1,13,12,15400499
+Rajasthan,Bengaluru,1416,4,1,15,6,16570141
+West Bengal,Mumbai,2867,2,3,10,13,73579887
+Karnataka,Jaipur,3799,3,1,32,7,24385086
+Maharashtra,Howrah,792,3,3,6,8,6564375
+Karnataka,Madurai,3606,2,1,30,12,19485494
+Telangana,Delhi NCR,919,2,2,13,13,12661308
+Karnataka,Vadodara,3532,4,2,27,11,22133941
+Maharashtra,Pune,4123,3,1,15,9,35051446
+Telangana,Kozhikode,2680,3,2,18,9,16748059
+Kerala,Warangal,1846,1,3,16,8,9578980
+Gujarat,Nashik,3863,5,1,25,10,26119324
+Gujarat,Mumbai,1905,5,3,5,11,51118949
+Uttar Pradesh,Jodhpur,4052,1,1,8,12,19430383
+Kerala,Ahmedabad,4975,5,2,16,12,37892313
+Kerala,Hyderabad,2190,2,3,30,14,20257103
+Karnataka,Pune,1575,5,2,11,3,15519480
+Gujarat,Hubli,3043,5,2,22,12,16762271
+Maharashtra,Jaipur,2793,1,1,4,2,17444228
+Tamil Nadu,Pune,656,4,3,35,5,7639665
+Tamil Nadu,Kochi,1169,5,2,35,1,10271178
+Telangana,Kanpur,1185,5,1,2,3,8860204
+Gujarat,Hubli,2301,4,1,23,1,12453833
+Gujarat,Mumbai,1583,1,1,16,13,40805575
+Tamil Nadu,Coimbatore,919,4,2,38,3,8489067
+Gujarat,Nagpur,1182,1,1,25,13,6933111
+Karnataka,Vadodara,1096,2,3,3,4,7811063
+West Bengal,Jodhpur,3942,1,3,11,7,19206707
+Delhi,Varanasi,3725,2,2,0,12,20595804
+Kerala,Nashik,1596,2,3,20,12,11656815
+Uttar Pradesh,Ahmedabad,544,1,1,18,5,4507909
+Telangana,Jodhpur,3195,3,2,20,5,16268188
+West Bengal,Delhi NCR,1229,1,1,17,13,15653976
+Tamil Nadu,Nagpur,819,5,2,2,1,7058208
+Kerala,Udaipur,3512,5,2,31,8,22285810
+Gujarat,Coimbatore,2709,3,1,9,13,21148251
+Uttar Pradesh,Kolkata,307,2,3,39,4,3858476
+Gujarat,Udaipur,2825,3,3,14,10,17891682
+Maharashtra,Thiruvananthapuram,3723,5,2,4,5,25491153
+Maharashtra,New Delhi,2319,3,1,3,2,43665931
+Uttar Pradesh,Vadodara,4890,1,1,27,12,27903098
+Uttar Pradesh,Chennai,4582,3,2,3,13,43687087
+Tamil Nadu,Madurai,3967,2,3,14,1,21185725
+Uttar Pradesh,Kolkata,3971,1,1,16,9,32865578
+Karnataka,Durgapur,3101,4,3,2,2,15231895
+Gujarat,Chennai,385,5,3,9,6,6585110
+West Bengal,Delhi NCR,3415,5,2,22,1,43788606
+Rajasthan,Ahmedabad,4532,3,2,17,1,33645376
+Uttar Pradesh,Hyderabad,2768,1,3,0,9,25063153
+Telangana,Nagpur,3919,4,1,34,4,21521567
+Maharashtra,Lucknow,1936,1,1,30,9,11480296
+Karnataka,Chennai,3883,5,2,0,11,38536569
+Kerala,Warangal,4309,1,3,2,5,20838707
+Rajasthan,Delhi NCR,3626,4,1,2,7,45955394
+West Bengal,Nagpur,2518,3,1,36,1,14097384
+Rajasthan,Howrah,2517,2,2,18,6,14248496
+Uttar Pradesh,Bengaluru,2669,1,3,28,8,27858940
+Tamil Nadu,Vadodara,3938,2,1,24,14,23262133
+Maharashtra,Warangal,2803,5,2,32,1,15065722
+Maharashtra,Hubli,1243,3,1,35,9,7273294
+Kerala,Kolkata,3137,3,1,28,3,26529924
+Tamil Nadu,Jaipur,2960,1,1,25,1,18159854
+Gujarat,Nagpur,3236,3,2,3,1,18240657
+Delhi,Pune,4744,1,3,13,13,39482038
+Karnataka,Kochi,4247,1,2,26,14,28862293
+Maharashtra,Pune,1976,2,3,32,11,17753130
+Telangana,Nagpur,1496,3,1,21,6,9313815
+Maharashtra,Ahmedabad,4405,1,3,2,11,32560893
+Rajasthan,Warangal,3087,2,1,22,6,15204627
+Maharashtra,Vadodara,1761,4,1,20,1,11676795
+Maharashtra,Ahmedabad,3618,2,2,22,14,26985238
+Delhi,Chennai,966,2,1,3,14,10203369
+Delhi,Kanpur,2476,1,2,20,3,13378523
+West Bengal,Pune,4043,5,3,36,7,35565536
+Gujarat,Kanpur,900,5,3,30,10,7874805
+Telangana,Kozhikode,2952,5,1,20,3,18832663
+Maharashtra,Udaipur,4722,2,2,25,3,27404862
+Maharashtra,Mumbai,4124,1,1,34,3,103596307
+Karnataka,Nashik,4206,3,2,37,12,27336114
+Delhi,Warangal,1279,2,2,23,7,7123422
+Telangana,Mumbai,2751,2,2,10,4,70367899
+Kerala,Warangal,928,1,3,28,4,5116926
+West Bengal,Howrah,1929,4,2,2,3,11994416
+Gujarat,Udaipur,3996,2,3,0,10,23891672
+Tamil Nadu,Warangal,3730,4,2,18,11,19433145
+Gujarat,Kozhikode,3974,4,3,21,9,24675068
+Rajasthan,Vadodara,4229,5,3,13,2,26465739
+Maharashtra,Nagpur,3065,1,3,13,4,16295064
+West Bengal,Nagpur,4669,4,1,15,8,25663835
+Rajasthan,Hubli,415,1,2,32,6,2748957
+Telangana,Delhi NCR,2303,5,1,12,14,30914855
+Tamil Nadu,Kanpur,992,1,2,37,7,5887795
+Delhi,Hyderabad,3462,2,2,11,13,31366738
+West Bengal,Jaipur,1405,4,1,37,7,10526916
+West Bengal,Pune,3308,1,3,38,2,27466452
+Maharashtra,Mysuru,2461,3,2,32,4,16690660
+Uttar Pradesh,Jaipur,453,1,3,32,10,4124810
+West Bengal,Pune,3999,4,1,28,10,34407346
+Karnataka,Nashik,4710,5,3,4,6,31800438
+Tamil Nadu,Kanpur,4086,5,2,5,3,23503010
+Tamil Nadu,Kolkata,1364,4,2,30,9,13265889
+Karnataka,Nashik,4500,2,2,15,13,28668194
+Kerala,Hyderabad,2213,2,1,30,4,19835214
+Karnataka,Thiruvananthapuram,1516,5,2,24,10,12087335
+Karnataka,Madurai,2701,5,1,32,13,16235547
+Tamil Nadu,Thiruvananthapuram,2072,4,3,12,2,14969234
+Gujarat,Hyderabad,2260,2,2,9,6,20840521
+Tamil Nadu,Warangal,3080,5,2,23,1,16535759
+Uttar Pradesh,Vadodara,3171,2,2,9,6,19211400
+Maharashtra,Ahmedabad,960,5,3,30,13,10093139
+Rajasthan,Kozhikode,2935,1,2,12,12,17225131
+Gujarat,Thiruvananthapuram,2629,3,1,2,10,17891039
+Delhi,Delhi NCR,4254,1,3,33,1,52018438
+Rajasthan,Kozhikode,2750,5,3,27,14,18604422
+Maharashtra,Coimbatore,1432,3,3,18,8,12208471
+Uttar Pradesh,Pune,999,3,3,22,5,10221260
+Uttar Pradesh,Thiruvananthapuram,2338,5,3,31,6,17272260
+Delhi,Jodhpur,4947,5,1,12,2,24874514
+Gujarat,Surat,4800,2,3,32,2,32427664
+Kerala,Surat,4857,5,2,33,12,34599641
+Karnataka,New Delhi,2479,4,3,32,9,47239342
+Gujarat,Surat,3138,5,3,4,3,23421407
+Kerala,Pune,1173,4,3,2,6,12177926
+Uttar Pradesh,Chennai,383,5,3,6,10,7108345
+Tamil Nadu,Kanpur,1722,2,3,23,5,10372237
+Maharashtra,Pune,2975,4,1,21,14,26303053
+Delhi,Coimbatore,3480,1,1,22,12,25157878
+Maharashtra,Ahmedabad,4616,4,3,29,4,34705100
+Telangana,Kozhikode,4275,2,1,17,10,25183273
+Telangana,Lucknow,1691,4,2,31,2,11513559
+Gujarat,Kolkata,3518,5,3,6,8,31427168
+Uttar Pradesh,Hubli,4507,5,2,32,10,23411896
+Uttar Pradesh,Jodhpur,914,2,2,4,7,5873481
+Karnataka,Surat,3271,3,3,27,11,23708506
+Karnataka,Hubli,3865,5,2,7,2,20150504
+Karnataka,Nagpur,3876,1,2,14,6,20522615
+Tamil Nadu,Jaipur,4870,2,2,3,14,30981820
+Rajasthan,Hubli,570,4,3,33,8,5226239
+West Bengal,Thiruvananthapuram,4366,4,3,4,7,29008229
+Rajasthan,Warangal,2768,1,2,32,1,13213452
+Maharashtra,Surat,1690,5,3,4,5,14441113
+Rajasthan,Bengaluru,3654,2,3,37,2,37684568
+Tamil Nadu,Howrah,4435,1,2,33,6,22854466
+Maharashtra,Howrah,3907,5,3,25,7,22757129
+Rajasthan,Thiruvananthapuram,2883,2,1,0,14,18855324
+Tamil Nadu,Mumbai,4373,4,3,3,14,112559352
+West Bengal,Nashik,3375,2,1,38,7,21366539
+Rajasthan,Nashik,4206,3,2,25,3,26911955
+Tamil Nadu,Bengaluru,589,2,3,32,7,7467748
+Karnataka,Mysuru,2780,3,2,32,5,18404791
+Uttar Pradesh,Durgapur,3552,2,2,7,8,15900586
+Karnataka,New Delhi,578,3,2,19,12,12784862
+Uttar Pradesh,Bengaluru,3224,4,2,15,8,34712650
+Delhi,Thiruvananthapuram,880,5,2,20,7,8480434
+Delhi,Vadodara,553,3,3,25,6,5069201
+Delhi,Kozhikode,4576,3,1,22,2,26820827
+West Bengal,Vadodara,1124,4,3,17,6,8941164
+Karnataka,Nashik,4132,3,3,30,13,26972978
+Uttar Pradesh,Thiruvananthapuram,999,1,3,11,12,7288860
+Tamil Nadu,Delhi NCR,1680,4,3,0,11,23194801
+Maharashtra,Bengaluru,4196,1,1,8,9,42861351
+Tamil Nadu,Ahmedabad,1973,4,3,2,2,16615888
+Maharashtra,New Delhi,3027,3,2,25,1,56141418
+Telangana,Vadodara,3456,1,3,8,11,20710342
+Tamil Nadu,Kozhikode,3688,3,3,15,13,22870299
+Rajasthan,Nagpur,4607,4,1,23,5,25176449
+Rajasthan,Bengaluru,683,3,1,13,11,8776700
+Gujarat,Kochi,641,1,2,2,6,5381986
+Karnataka,Thiruvananthapuram,2287,1,3,33,3,14711099
+Maharashtra,Udaipur,4359,3,3,32,8,26212071
+Maharashtra,Warangal,3409,2,3,23,7,17052908
+Karnataka,Bengaluru,4382,4,2,8,2,46323806
+West Bengal,New Delhi,4815,4,1,12,12,89056408
+Gujarat,Kozhikode,3098,3,2,1,7,19250475
+West Bengal,Udaipur,3540,2,3,6,1,21123369
+West Bengal,New Delhi,2288,1,1,20,9,42080444
+West Bengal,Jodhpur,3714,5,1,18,13,19790320
+Karnataka,Pune,2149,5,2,24,7,20019279
+West Bengal,Kochi,605,3,1,21,6,5632901
+Rajasthan,Jaipur,3913,2,1,10,13,25104801
+Delhi,Udaipur,3049,2,3,32,2,18196880
+Telangana,Delhi NCR,1435,4,3,31,3,19814548
+Maharashtra,Kolkata,505,1,1,20,1,4559259
+Maharashtra,Jaipur,4891,2,1,38,10,30713145
+Telangana,Chennai,3750,5,2,19,13,37070625
+Karnataka,Jodhpur,4111,1,2,7,5,19539047
+Tamil Nadu,Varanasi,3922,1,1,36,9,20244552
+Karnataka,Lucknow,3899,3,3,8,13,23963541
+Maharashtra,Bengaluru,2851,2,1,24,6,29777606
+Maharashtra,New Delhi,4608,3,1,24,5,84684677
+Telangana,Mumbai,609,2,3,32,12,17066869
+West Bengal,Hyderabad,3008,4,3,1,3,28313558
+Karnataka,Jaipur,2291,3,2,18,5,15590474
+Uttar Pradesh,Varanasi,571,3,2,19,8,5052312
+Telangana,Ahmedabad,3942,5,2,28,12,30546099
+Rajasthan,Hyderabad,4386,3,2,5,2,39233252
+Maharashtra,Jaipur,2122,2,3,16,5,14462454
+Telangana,Jaipur,3573,5,1,24,6,24321599
+Karnataka,Ahmedabad,4838,3,2,37,10,35750240
+Maharashtra,New Delhi,4649,3,2,3,8,86088940
+Tamil Nadu,Hyderabad,820,4,3,29,8,9796736
+Telangana,Nashik,1276,3,3,19,5,9876746
+Gujarat,Durgapur,4022,1,1,2,9,17402325
+Maharashtra,Nagpur,3851,5,1,22,4,21987051
+Karnataka,Durgapur,4405,1,3,17,12,18951611
+Delhi,Thiruvananthapuram,3073,5,2,25,9,21396046
+Uttar Pradesh,Coimbatore,2852,4,2,35,11,22564468
+Kerala,Jaipur,3132,3,2,7,7,20788488
+West Bengal,Vadodara,4207,3,1,16,6,24968413
+Kerala,Jodhpur,452,3,2,30,4,4014665
+Karnataka,Jaipur,3264,5,2,36,2,22417611
+Rajasthan,Varanasi,3216,3,3,32,8,18243741
+Rajasthan,Nashik,3100,1,2,26,6,19481917
+Delhi,Pune,2052,3,3,3,12,18953131
+West Bengal,Vadodara,2910,4,2,21,3,18163394
+Gujarat,Howrah,4175,1,1,25,7,21831137
+Delhi,Thiruvananthapuram,1404,3,2,31,10,10490978
+Kerala,Ahmedabad,2836,3,2,23,7,21731332
+Delhi,Mysuru,4499,2,3,34,6,28522377
+Kerala,Nagpur,4154,5,3,36,2,23452628
+Maharashtra,Hubli,3794,1,3,31,8,18346496
+Rajasthan,Kozhikode,2214,2,2,6,1,13712115
+Maharashtra,Vadodara,3372,4,2,32,13,20977993
+Uttar Pradesh,Kozhikode,1306,5,1,30,1,9603458
+West Bengal,Delhi NCR,706,1,2,11,6,9727171
+Gujarat,Chennai,466,3,1,10,5,6226356
+Kerala,Jaipur,808,1,3,23,9,5976539
+Gujarat,Chennai,1961,3,3,7,13,20111335
+Kerala,Hyderabad,3964,5,3,31,12,37099961
+Karnataka,Durgapur,3789,3,1,37,7,16876310
+Delhi,Hubli,980,4,2,21,2,6706873
+Uttar Pradesh,Durgapur,2824,3,3,33,13,13677251
+Rajasthan,Lucknow,2420,4,2,18,12,16221384
+Kerala,Hubli,4977,5,2,19,7,25618299
+Gujarat,Hubli,4657,5,3,13,3,23932632
+Uttar Pradesh,Mumbai,1663,1,1,32,1,42192845
+Tamil Nadu,Pune,1631,4,2,9,11,15763494
+Tamil Nadu,Thiruvananthapuram,2592,4,3,15,8,18517123
+Maharashtra,Howrah,1838,2,2,3,14,11180157
+Rajasthan,Kozhikode,3708,2,2,26,12,22059997
+Karnataka,Mumbai,860,2,2,27,3,22643797
+Gujarat,Chennai,1399,3,2,15,11,14692798
+Delhi,Ahmedabad,2203,2,2,32,8,16848722
+Delhi,Varanasi,474,4,1,18,7,4616421
+Gujarat,Thiruvananthapuram,2456,3,1,20,12,16805578
+West Bengal,Mysuru,2530,5,3,21,2,18262172
+Karnataka,Jaipur,4587,1,1,8,13,28508558
+Uttar Pradesh,Thiruvananthapuram,4460,2,1,8,14,28466475
+Kerala,Coimbatore,4220,5,1,8,14,32527573
+West Bengal,Jodhpur,1797,4,2,26,1,10205973
+Kerala,Pune,4154,1,2,16,7,34299398
+Kerala,Mysuru,3471,5,3,7,13,24501123
+West Bengal,Kochi,1867,1,3,15,1,13201767
+Maharashtra,Udaipur,1451,2,3,17,6,9789247
+Tamil Nadu,Mysuru,668,4,2,32,13,6716085
+Kerala,Durgapur,342,1,1,0,11,2410597
+West Bengal,Kolkata,2207,5,1,11,10,20740310
+West Bengal,Durgapur,3790,2,2,5,11,17156382
+Telangana,Thiruvananthapuram,2835,2,3,4,10,19092858
+Maharashtra,Jodhpur,4473,5,3,15,8,23582395
+Rajasthan,Lucknow,3173,5,3,17,7,20920106
+Telangana,Hyderabad,2124,1,2,17,4,18870978
+Telangana,Surat,1593,3,3,0,1,12584337
+Gujarat,New Delhi,3686,2,3,18,1,67786769
+Tamil Nadu,Madurai,3272,1,2,7,4,17546668
+West Bengal,Mumbai,4222,5,1,2,5,108640013
+Tamil Nadu,Jodhpur,1292,1,2,24,12,6935064
+Karnataka,New Delhi,2686,5,2,4,7,51683969
+Gujarat,Mysuru,2540,4,2,39,14,17690594
+Rajasthan,Hyderabad,1776,5,2,18,4,18208619
+Tamil Nadu,Mysuru,3707,5,1,17,10,25379550
+Delhi,Kanpur,689,5,3,30,14,6783078
+Kerala,Jodhpur,1299,3,2,32,12,7965640
+Karnataka,Coimbatore,4920,5,1,17,1,36963193
+Maharashtra,Mumbai,2155,2,3,38,11,55518371
+Rajasthan,Hyderabad,958,2,3,15,10,10156761
+Karnataka,Surat,3063,1,3,15,7,21052516
+Kerala,Lucknow,3963,3,2,37,2,23512920
+Gujarat,Nagpur,1781,1,2,6,13,10275959
+Kerala,Lucknow,4031,2,3,13,11,24274884
+Telangana,Durgapur,751,2,3,24,2,4632436
+Kerala,New Delhi,2775,4,3,31,8,52626807
+Telangana,Vadodara,3522,5,3,37,12,22418959
+Gujarat,Jaipur,1837,2,3,21,10,12740522
+Uttar Pradesh,Mysuru,3393,1,3,15,10,21634567
+Telangana,Varanasi,1182,1,1,28,10,6692708
+Maharashtra,Warangal,4708,5,3,15,5,24312206
+Kerala,Nashik,4368,5,2,11,10,29320560
+Kerala,Coimbatore,2866,4,2,16,2,22260390
+Maharashtra,Vadodara,3577,3,2,36,5,21389272
+Delhi,Kolkata,674,1,3,26,8,6739248
+West Bengal,Surat,4846,5,2,24,6,34316805
+Uttar Pradesh,Bengaluru,3997,1,1,12,3,40736109
+Rajasthan,Surat,3362,5,3,7,8,25369640
+Telangana,Thiruvananthapuram,4990,2,2,4,14,31814373
+Maharashtra,Surat,3550,1,1,11,9,24006257
+Gujarat,Coimbatore,4895,2,1,2,5,35498515
+Telangana,Varanasi,4859,1,2,34,13,25159454
+West Bengal,New Delhi,412,3,1,32,2,8933145
+Gujarat,New Delhi,3497,4,2,21,2,65058873
+Karnataka,Udaipur,2678,2,1,8,7,16335064
+Kerala,Mysuru,2224,5,3,17,1,16399871
+Karnataka,Chennai,439,3,3,28,10,6199376
+Telangana,Delhi NCR,1724,1,3,38,12,21777070
+West Bengal,Kolkata,3249,2,3,26,2,27593203
+Uttar Pradesh,Howrah,3468,1,3,35,10,18514564
+Telangana,Thiruvananthapuram,816,1,2,16,4,5864497
+Maharashtra,Durgapur,2916,1,3,33,1,12401213
+Tamil Nadu,Mysuru,1187,4,3,2,4,9883051
+Telangana,Mysuru,3404,4,3,4,13,23309465
+Kerala,Kanpur,349,5,3,13,12,5199972
+Kerala,Hubli,4251,2,1,2,11,20669299
+Telangana,Pune,3860,3,3,22,13,33156129
+Gujarat,Kolkata,318,3,3,38,10,4703374
+Tamil Nadu,Ahmedabad,1773,3,2,29,5,14440432
+Maharashtra,Nagpur,4361,1,1,22,9,22778761
+Telangana,Durgapur,2906,4,2,26,1,13856821
+Gujarat,Nashik,751,2,3,9,12,6328875
+Kerala,Nashik,4065,1,2,24,5,25127219
+Kerala,Warangal,2738,4,2,12,2,14799326
+West Bengal,Hubli,4610,4,3,15,9,23656613
+Telangana,Hubli,1849,2,1,33,6,9632425
+Tamil Nadu,Kanpur,3774,2,1,36,2,19616457
+Delhi,Varanasi,427,2,2,21,14,4024965
+Tamil Nadu,Jodhpur,3061,1,3,16,3,14697564
+Kerala,Ahmedabad,4756,5,2,22,14,36387256
+Kerala,Chennai,4964,2,2,35,8,46286441
+Karnataka,Jaipur,1715,5,2,8,1,13194659
+Kerala,Nashik,501,1,3,1,12,4605727
+Maharashtra,Madurai,2669,5,3,31,3,16245353
+Rajasthan,Kochi,817,3,1,21,13,7358563
+Telangana,Mysuru,1641,5,3,12,10,13362887
+Tamil Nadu,Pune,2288,2,2,7,1,19718841
+Rajasthan,Udaipur,3845,1,2,0,11,22417418
+Gujarat,Hyderabad,4820,2,1,16,11,42523057
+Delhi,Jaipur,4102,3,3,11,8,27154323
+Maharashtra,Howrah,3575,2,2,3,1,19432088
+Tamil Nadu,Thiruvananthapuram,3954,2,1,12,13,25193142
+Rajasthan,Pune,2734,2,1,30,5,22849603
+Delhi,Coimbatore,507,4,2,6,4,6197602
+Karnataka,Chennai,2933,3,2,22,7,28297605
+Maharashtra,Kolkata,4417,2,3,23,14,37287767
+Maharashtra,Durgapur,453,2,1,4,5,3066440
+Karnataka,Mysuru,3666,2,2,4,8,23900571
+Telangana,Ahmedabad,4614,1,1,16,12,33493970
+Karnataka,Jodhpur,1818,4,3,29,14,11080604
+Maharashtra,Hubli,2900,1,2,8,11,14384117
+Maharashtra,Kanpur,2495,4,3,5,1,15088877
+Rajasthan,Mysuru,4798,2,1,24,5,29908373
+Kerala,Kochi,4991,3,3,18,4,34761281
+Delhi,Warangal,3854,5,3,15,3,20510014
+Karnataka,Thiruvananthapuram,2714,5,1,20,5,18852909
+Delhi,Varanasi,3149,2,3,1,10,17906261
+Karnataka,Kanpur,2042,1,1,9,3,11019975
+Gujarat,Ahmedabad,1606,3,2,15,8,13521618
+Maharashtra,Udaipur,4149,4,1,36,13,25053426
+Kerala,Vadodara,4468,2,1,14,3,25711463
+Rajasthan,Vadodara,4876,3,2,12,1,28549536
+Kerala,Jaipur,4955,3,1,12,9,31842272
+Kerala,Madurai,4495,4,2,31,9,25066981
+Kerala,Surat,2855,3,2,7,6,20818645
+Delhi,Warangal,2605,1,1,17,10,12815084
+Karnataka,Durgapur,4808,1,3,35,1,20012685
+Uttar Pradesh,Lucknow,1388,1,3,25,8,8807491
+Gujarat,Jaipur,2942,3,2,9,2,19512619
+Tamil Nadu,Nagpur,1477,1,3,30,9,8516662
+Kerala,Varanasi,3294,4,3,32,14,19286128
+Telangana,Jodhpur,859,3,1,28,8,5485505
+Delhi,Bengaluru,3264,5,2,4,3,35684152
+Rajasthan,Durgapur,1571,3,2,12,13,8633182
+Tamil Nadu,Madurai,2113,4,1,0,5,13083558
+Uttar Pradesh,Hubli,3215,5,3,22,9,17929150
+Telangana,Kolkata,909,3,2,39,13,9420730
+Uttar Pradesh,Ahmedabad,2761,1,3,2,1,20652822
+Tamil Nadu,Jaipur,4420,2,2,2,9,28428626
+Kerala,Hyderabad,583,2,2,6,4,6525401
+Telangana,Jaipur,3228,1,2,35,4,20120945
+Uttar Pradesh,Mysuru,4696,2,2,34,4,29269948
+Rajasthan,Warangal,1391,2,3,14,10,8371631
+Karnataka,Mysuru,1116,1,3,39,12,7928873
+Maharashtra,Warangal,382,1,3,2,9,3271322
+Karnataka,Bengaluru,2220,3,3,28,14,24340875
+Tamil Nadu,Jodhpur,3791,3,1,29,6,18844701
+Delhi,Madurai,3444,1,2,38,11,18072400
+Maharashtra,Coimbatore,2393,4,2,17,8,19249607
+Gujarat,Udaipur,475,2,2,10,12,4562205
+Rajasthan,Udaipur,3004,3,1,37,14,18441647
+Gujarat,Coimbatore,669,2,3,39,4,5994096
+Telangana,Kanpur,2118,5,2,0,3,13486612
+Maharashtra,Udaipur,2401,1,3,28,14,14685962
+Gujarat,Thiruvananthapuram,3790,4,3,9,1,25361538
+Gujarat,Kozhikode,2079,5,1,27,10,14248835
+Uttar Pradesh,Hyderabad,1664,5,1,30,7,17057133
+Karnataka,Ahmedabad,4762,5,3,18,4,36347012
+Uttar Pradesh,Pune,3642,1,2,2,14,30397748
+Maharashtra,Kozhikode,3976,3,2,35,8,23780491
+Maharashtra,Jaipur,2726,1,1,14,14,17281195
+Tamil Nadu,Kolkata,372,3,1,32,3,4510767
+Uttar Pradesh,Vadodara,3262,5,1,25,1,20330846
+West Bengal,Kochi,1159,5,1,15,5,10235904
+Karnataka,Ahmedabad,4156,4,1,35,14,31543286
+Maharashtra,Kolkata,4438,3,1,32,2,37045320
+Tamil Nadu,Surat,2724,5,1,19,3,20237540
+Uttar Pradesh,Jodhpur,1364,2,2,12,14,7887361
+Karnataka,Lucknow,2517,4,1,32,6,16162592
+Uttar Pradesh,Madurai,4317,1,1,4,3,22516095
+Gujarat,Hyderabad,2559,4,2,36,3,23753255
+Tamil Nadu,Udaipur,4051,2,2,13,12,24103415
+Karnataka,Coimbatore,2386,3,3,26,6,19022129
+Kerala,New Delhi,668,1,1,22,5,12638553
+Telangana,Kozhikode,3104,1,1,13,10,18076962
+Telangana,Mumbai,450,3,1,39,9,13166520
+Karnataka,Lucknow,1434,4,1,3,1,10163760
+Uttar Pradesh,Nagpur,3084,5,3,38,13,18457175
+Tamil Nadu,Udaipur,4464,4,2,18,3,27049831
+Telangana,Surat,2646,2,2,3,3,18866127
+Tamil Nadu,Jodhpur,2550,5,1,29,11,14410783
+Telangana,Kozhikode,360,4,1,18,6,4255360
+Gujarat,Bengaluru,3310,3,1,30,8,34746629
+Uttar Pradesh,Madurai,4201,2,3,30,3,22371779
+Gujarat,Kolkata,1637,2,3,8,3,14744872
+Telangana,Kanpur,1484,2,2,12,6,8968439
+Kerala,New Delhi,4726,5,1,13,8,88168657
+Kerala,Kolkata,1851,1,1,9,6,15600762
+Gujarat,Mysuru,4733,5,1,30,13,31258094
+Kerala,Chennai,1929,4,1,36,12,19701401
+Telangana,Varanasi,1627,1,3,22,14,9709875
+Karnataka,Howrah,1826,4,2,26,10,11627941
+Gujarat,Mysuru,1973,1,2,5,3,12943617
+Delhi,Mumbai,1661,5,3,25,4,44561670
+Uttar Pradesh,Madurai,1873,2,1,1,1,10421040
+Kerala,New Delhi,2986,3,2,12,13,55897806
+Kerala,Nagpur,4670,2,2,18,8,24914358
+Maharashtra,Mumbai,2666,5,3,0,4,69950211
+West Bengal,Nashik,4057,1,1,39,6,24864076
+Gujarat,Mysuru,2734,2,2,31,11,17849916
+Rajasthan,Nagpur,2293,5,1,21,3,14053672
+Kerala,Chennai,1169,4,2,28,11,13336507
+Uttar Pradesh,Pune,1314,3,3,1,12,13167955
+Delhi,Coimbatore,2211,2,1,39,11,16618276
+Kerala,Kanpur,902,1,3,37,6,5525217
+Delhi,Chennai,4121,4,2,10,12,40032193
+Telangana,Jaipur,990,5,3,16,11,9381750
+Telangana,Warangal,793,3,3,7,9,6068354
+West Bengal,Bengaluru,789,1,3,21,9,9252115
+Karnataka,Kochi,2856,5,2,3,10,21920757
+Rajasthan,Kochi,4785,5,1,10,3,33795766
+Maharashtra,Pune,594,2,3,7,3,6567206
+West Bengal,Hubli,4327,2,1,8,4,20741934
+Tamil Nadu,Howrah,3143,1,2,25,12,16981643
+Maharashtra,Hyderabad,3212,5,1,1,7,30188281
+Gujarat,Hubli,2017,2,3,15,3,10783496
+Uttar Pradesh,Vadodara,2896,3,3,30,10,18290120
+Tamil Nadu,Nashik,2173,3,3,5,8,15541693
+Tamil Nadu,Udaipur,4963,5,3,20,11,30675408
+West Bengal,Chennai,3558,2,3,25,8,33576595
+Karnataka,Varanasi,3117,1,3,18,6,16700930
+West Bengal,Varanasi,744,1,2,27,4,4496474
+Gujarat,Udaipur,3941,1,2,7,11,23067245
+Kerala,Madurai,4758,3,2,13,12,26056355
+Kerala,Durgapur,1041,2,1,23,11,5788820
+Karnataka,Warangal,2341,2,1,36,5,11598295
+Gujarat,Warangal,979,3,2,25,12,6537894
+Karnataka,Kanpur,2767,1,1,30,2,14312836
+Delhi,Pune,3997,1,1,31,13,32888360
+Kerala,Jaipur,1658,5,3,1,6,13419549
+Tamil Nadu,Kanpur,362,4,3,24,3,4178122
+Rajasthan,Vadodara,2859,2,1,1,6,17245061
+Uttar Pradesh,Coimbatore,4069,2,1,0,12,30215661
+Gujarat,Howrah,4651,2,2,35,5,24483909
+Maharashtra,Surat,434,4,1,11,14,5476591
+Karnataka,Jodhpur,3944,5,3,8,2,20852215
+Uttar Pradesh,Delhi NCR,2435,4,1,35,12,31380662
+Maharashtra,Lucknow,3578,1,2,27,13,20667282
+Uttar Pradesh,Surat,1122,1,3,37,14,8721115
+Rajasthan,New Delhi,3374,2,3,32,5,62352726
+Maharashtra,Varanasi,3281,3,3,21,5,18412471
+West Bengal,Nashik,420,2,3,24,14,4303513
+Telangana,Kolkata,1937,3,1,17,9,17449285
+West Bengal,Kozhikode,1224,4,2,5,11,9489578
+Kerala,Nashik,944,1,1,17,8,6732015
+Telangana,Vadodara,2332,3,1,15,12,14759205
+West Bengal,Chennai,3061,4,3,14,12,30645225
+Telangana,Lucknow,2368,1,2,7,7,14371927
+Telangana,Udaipur,541,3,3,12,12,5490131
+Tamil Nadu,Nagpur,2968,2,1,6,13,16363805
+Karnataka,Varanasi,1102,2,1,16,14,6974698
+Karnataka,New Delhi,4464,2,3,31,3,81760902
+Tamil Nadu,Delhi NCR,495,4,1,21,10,8240712
+Uttar Pradesh,Jaipur,2487,2,1,12,4,16345671
+Delhi,Udaipur,3815,5,3,22,6,24354097
+Uttar Pradesh,Mysuru,2630,1,1,28,3,16276888
+Maharashtra,Bengaluru,2659,4,2,21,11,29312398
+Maharashtra,Jaipur,3906,2,3,0,9,25482437
+Telangana,Chennai,576,1,2,28,8,6091185
+West Bengal,Delhi NCR,360,3,1,4,6,6441995
+West Bengal,Warangal,3690,2,1,34,4,17477210
+Karnataka,Nashik,2213,1,3,9,7,14474972
+Gujarat,Thiruvananthapuram,4227,5,1,18,13,28418966
+Uttar Pradesh,Kanpur,2891,3,3,36,11,16791280
+Kerala,Hyderabad,866,5,3,6,3,10729589
+Rajasthan,Vadodara,4235,1,3,34,10,24630589
+West Bengal,Durgapur,1871,5,3,12,8,10890273
+Rajasthan,Jodhpur,1500,1,3,9,1,7951324
+Telangana,Bengaluru,4709,1,2,1,3,48262597
+Rajasthan,Nashik,3154,5,3,5,11,22621548
+Kerala,Kozhikode,3195,1,2,7,5,18455552
+Tamil Nadu,Warangal,1536,2,1,35,5,8101416
+Kerala,Nagpur,436,1,3,24,10,3643294
+Rajasthan,Lucknow,1329,4,1,39,14,9646776
+Kerala,New Delhi,2456,1,3,6,2,45296388
+Delhi,Howrah,2894,4,2,22,10,17088312
+Telangana,Varanasi,961,1,2,18,8,6084239
+Uttar Pradesh,Jodhpur,2772,1,2,21,5,13544918
+Tamil Nadu,Vadodara,2977,5,1,12,7,19408819
+West Bengal,Nashik,2608,2,3,20,7,17591781
+Maharashtra,Lucknow,386,2,1,0,14,3639375
+Uttar Pradesh,Lucknow,2812,3,2,18,5,17261710
+Maharashtra,Pune,3242,5,1,32,8,28696967
+Telangana,Ahmedabad,3073,5,2,3,9,24885624
+Tamil Nadu,Surat,2804,2,2,2,4,19752246
+Karnataka,Thiruvananthapuram,3610,5,2,26,4,24669170
+West Bengal,Thiruvananthapuram,2000,2,3,34,8,13487597
+Delhi,Surat,3970,5,3,27,1,28821433
+Karnataka,Durgapur,3000,1,2,5,4,12935687
+Telangana,Warangal,3929,2,1,5,6,19049468
+Uttar Pradesh,Surat,4890,2,1,22,13,33105274
+Delhi,Udaipur,1947,4,3,32,4,13192070
+Kerala,Lucknow,3618,5,2,15,6,22797634
+Rajasthan,Hyderabad,3987,5,1,23,5,36701685
+Delhi,Madurai,896,2,2,4,14,6487509
+Telangana,Varanasi,4845,1,1,12,9,25450419
+Gujarat,Delhi NCR,784,1,3,11,10,11012130
+Rajasthan,Jaipur,945,1,2,4,9,7067514
+Maharashtra,Nashik,3389,5,2,36,4,23171391
+West Bengal,Surat,4684,4,1,30,13,33032547
+Maharashtra,Howrah,1020,2,1,27,14,6711688
+Delhi,Hyderabad,798,3,1,27,4,8419994
+Maharashtra,Nashik,1973,4,2,29,12,14504480
+Telangana,Jodhpur,3367,3,3,17,8,17675150
+Kerala,Durgapur,414,4,3,26,10,4358982
+Uttar Pradesh,Jodhpur,3279,1,1,34,4,15442824
+West Bengal,Mumbai,2036,5,3,25,2,53758534
+Maharashtra,Ahmedabad,3911,3,1,38,13,29162546
+Maharashtra,Vadodara,2553,4,3,17,13,17058288
+Delhi,Durgapur,2594,5,2,32,14,13294493
+Uttar Pradesh,Kochi,3930,3,1,24,2,27250968
+Karnataka,Thiruvananthapuram,446,2,3,30,1,4223175
+Maharashtra,Kochi,4282,4,2,36,5,30232433
+Telangana,Kolkata,3753,2,3,1,6,31956217
+Gujarat,Coimbatore,4807,1,2,32,9,34632612
+West Bengal,Kanpur,2710,2,2,38,5,14917625
+Maharashtra,Thiruvananthapuram,436,2,3,31,13,4432577
+Telangana,Udaipur,3660,4,3,17,6,22737097
+Telangana,Hyderabad,3305,1,2,16,6,29217222
+West Bengal,Mumbai,3852,2,2,33,3,97654192
+Karnataka,Durgapur,318,5,2,38,12,4275951
+Telangana,Delhi NCR,2542,3,1,6,4,32285668
+Gujarat,Nashik,748,2,2,34,1,5577022
+Telangana,Vadodara,2248,1,1,29,4,13131881
+Telangana,Howrah,1245,2,2,11,1,7645831
+Telangana,Kolkata,4536,3,1,34,5,37820540
+Kerala,Kochi,2220,1,2,10,11,15697061
+Kerala,Kolkata,3277,4,2,3,11,29178327
+Karnataka,Delhi NCR,4488,1,2,24,8,54998902
+Maharashtra,Kolkata,4315,4,3,31,8,37142154
+Telangana,Warangal,538,1,3,19,5,3619013
+Uttar Pradesh,Thiruvananthapuram,504,3,2,30,14,5020368
+Maharashtra,Coimbatore,2907,3,1,3,10,22364891
+Karnataka,Bengaluru,4640,1,1,37,2,46676901
+Tamil Nadu,Hubli,3688,2,2,0,12,18662056
+Maharashtra,Varanasi,3272,3,3,2,6,18611062
+Maharashtra,Howrah,4690,4,1,36,1,25292635
+Rajasthan,New Delhi,2987,4,3,21,7,56640152
+Delhi,Kanpur,4466,5,1,16,11,25565991
+Rajasthan,Vadodara,1648,4,2,13,4,11614118
+Gujarat,Kozhikode,4700,5,3,34,5,28813460
+Kerala,Chennai,1116,1,1,12,6,10804591
+Kerala,Ahmedabad,1120,1,2,34,11,8952990
+Delhi,Nagpur,492,1,2,1,1,3480759
+West Bengal,Hyderabad,2076,2,2,12,9,19198838
+West Bengal,Coimbatore,3945,2,3,15,10,29667872
+Karnataka,Durgapur,4924,5,3,17,4,22742249
+Delhi,Udaipur,550,4,2,6,8,5643000
+Maharashtra,Hyderabad,2088,4,3,35,5,20362942
+West Bengal,Delhi NCR,4000,1,1,29,11,48854608
+Telangana,Durgapur,2763,3,2,6,8,13228772
+Uttar Pradesh,Kochi,1467,2,2,14,1,10815411
+Maharashtra,Hyderabad,4193,2,3,39,8,37322892
+Gujarat,Surat,1396,1,2,18,11,10139291
+Telangana,Jaipur,2979,2,1,36,13,19358773
+Telangana,Surat,2147,1,3,1,11,15561463
+Delhi,Chennai,4204,5,3,12,4,40941612
+Karnataka,Nagpur,804,4,2,39,2,5947177
+Gujarat,Warangal,1921,3,2,30,11,10588315
+West Bengal,Varanasi,2772,4,2,15,6,16510677
+Delhi,Surat,2846,4,3,5,2,21211170
+West Bengal,New Delhi,1687,5,2,27,5,33150997
+Delhi,Kozhikode,3294,2,1,31,2,18967611
+Delhi,New Delhi,4116,3,2,9,3,75935242
+Delhi,Vadodara,1017,2,2,17,11,7309675
+Karnataka,Durgapur,3784,4,3,3,6,18173057
+Delhi,Jaipur,4734,1,2,8,1,29116082
+Tamil Nadu,Chennai,958,4,3,6,6,11409330
+Uttar Pradesh,New Delhi,4308,2,2,7,3,78927613
+West Bengal,Nashik,4824,4,1,6,7,31594459
+Maharashtra,Delhi NCR,4534,1,1,39,2,54969834
+Rajasthan,Varanasi,4064,5,3,2,14,23795220
+Gujarat,Nashik,3289,2,3,16,6,21289389
+Kerala,Bengaluru,4937,4,2,1,8,52051860
+Karnataka,Bengaluru,2404,2,2,14,1,25308757
+Maharashtra,Ahmedabad,1555,5,1,28,11,13626797
+Telangana,Nagpur,2782,4,2,21,11,16774119
+Tamil Nadu,Mumbai,683,4,1,3,13,19904313
+Kerala,Lucknow,2907,2,3,5,9,18034439
+Rajasthan,Kanpur,493,2,2,37,5,3611332
+Maharashtra,Nashik,4107,1,3,25,5,25778655
+Kerala,Delhi NCR,4019,5,2,10,13,51552997
+Maharashtra,Hubli,2881,1,1,25,12,14000340
+Tamil Nadu,Udaipur,2865,4,3,16,5,18249524
+Rajasthan,Warangal,3063,2,3,23,6,15391156
+Telangana,Thiruvananthapuram,3098,4,2,27,2,20971142
+Delhi,Madurai,2639,4,3,34,6,15713116
+West Bengal,Thiruvananthapuram,3706,3,1,30,14,24193339
+Telangana,Kanpur,1031,3,3,12,11,7702429
+Delhi,Vadodara,3172,4,3,34,4,19975514
+Karnataka,Lucknow,3420,2,2,15,8,20277903
+Uttar Pradesh,Kanpur,4477,4,3,14,13,25308571
+Gujarat,Nashik,2904,3,2,17,11,19814048
+Gujarat,Jaipur,2682,2,2,36,9,17667139
+West Bengal,Lucknow,831,4,3,26,9,7527804
+Rajasthan,Madurai,4616,5,1,34,8,25728377
+Tamil Nadu,Chennai,934,5,2,34,3,11117474
+Rajasthan,Udaipur,2069,4,3,27,10,14309466
+Tamil Nadu,Thiruvananthapuram,4104,2,2,38,11,26313556
+Rajasthan,Bengaluru,2670,4,1,37,11,29143366
+Uttar Pradesh,Nagpur,302,4,1,8,4,3986232
+Karnataka,Jodhpur,505,3,2,11,1,4265094
+Karnataka,Thiruvananthapuram,4435,5,1,14,9,29529366
+Delhi,Warangal,2921,3,3,20,5,15466722
+Kerala,Lucknow,3190,3,3,34,6,19468853
+Karnataka,Chennai,3493,4,2,32,3,33652715
+Karnataka,Howrah,2966,3,1,18,11,17035938
+Telangana,Howrah,3606,5,3,22,10,21363405
+Telangana,Udaipur,1197,3,3,12,8,8815942
+Delhi,Chennai,1385,5,3,0,7,15945755
+Kerala,Kanpur,1579,3,2,28,1,9374675
+West Bengal,Hyderabad,970,5,2,23,10,11304590
+Telangana,Delhi NCR,1805,3,3,15,12,24280714
+West Bengal,Madurai,3875,3,3,24,5,21578805
+Maharashtra,Hubli,2255,2,1,22,10,11491789
+Telangana,Hyderabad,549,5,1,27,9,7363684
+Uttar Pradesh,Nashik,2192,5,1,15,12,16312107
+Kerala,Lucknow,3739,5,2,37,11,23551394
+Delhi,Coimbatore,2153,1,3,10,12,16578537
+Maharashtra,Vadodara,3154,3,2,2,6,19594411
+Kerala,Ahmedabad,1803,5,3,14,8,15964719
+Uttar Pradesh,Varanasi,3685,1,1,0,10,19749958
+Kerala,Coimbatore,3871,2,1,6,1,28385169
+Uttar Pradesh,Kanpur,4092,5,1,0,10,23581246
+Uttar Pradesh,Jaipur,3726,5,1,31,11,25385749
+West Bengal,Nashik,343,1,3,8,7,3360053
+Rajasthan,Ahmedabad,3912,3,1,28,3,29059580
+Maharashtra,Mumbai,2918,2,3,25,9,74699544
+Kerala,Kochi,4978,5,3,22,6,35487408
+Tamil Nadu,Bengaluru,3463,3,2,28,5,36456659
+Maharashtra,Delhi NCR,1588,2,1,37,8,20425336
+Rajasthan,Kolkata,3242,4,1,32,8,28253439
+Maharashtra,Ahmedabad,519,4,2,6,12,6655735
+Karnataka,Lucknow,2225,2,3,11,12,14374155
+Tamil Nadu,Coimbatore,3272,1,1,30,3,23263665
+Rajasthan,Vadodara,3813,2,3,31,2,22319669
+West Bengal,Lucknow,2748,2,2,19,2,16577421
+Kerala,Kolkata,3771,1,3,16,14,31460474
+Gujarat,Howrah,3074,1,1,35,5,15973045
+Rajasthan,Bengaluru,1290,3,3,2,10,15355911
+Delhi,Jaipur,3246,3,3,0,12,21968643
+Kerala,Chennai,2112,1,1,26,7,19890628
+Rajasthan,Varanasi,1103,4,1,39,8,7784383
+Karnataka,Madurai,789,4,3,32,10,6888309
+Gujarat,Lucknow,3856,2,3,19,8,22994682
+Karnataka,Warangal,1793,5,2,13,13,11320379
+Gujarat,Kanpur,3945,2,1,35,12,21162979
+Delhi,New Delhi,3191,2,3,4,8,59424351
+Kerala,Varanasi,2005,5,1,22,10,12901453
+West Bengal,Jaipur,3816,1,2,14,12,24009790
+Karnataka,Ahmedabad,3640,4,3,5,11,28538032
+Karnataka,New Delhi,353,2,3,32,3,7855787
+Uttar Pradesh,Nagpur,2875,5,3,18,14,17932990
+Gujarat,Jodhpur,3891,3,1,12,11,19402700
+Telangana,Varanasi,915,2,2,28,2,5647275
+Kerala,New Delhi,1254,4,1,5,13,25373145
+Gujarat,Lucknow,2733,1,3,14,4,16143863
+Uttar Pradesh,Durgapur,1929,2,2,15,1,9120592
+Maharashtra,Surat,3081,2,3,23,3,21438185
+Gujarat,Surat,949,5,3,22,11,9621263
+West Bengal,Kanpur,2647,3,1,9,9,15200454
+Kerala,Jaipur,4790,3,3,16,7,30831766
+Uttar Pradesh,Madurai,3578,1,2,29,7,18915693
+Maharashtra,Kanpur,2940,4,3,9,1,17209765
+Tamil Nadu,Kozhikode,4101,1,3,18,7,23881856
+Uttar Pradesh,Hubli,2861,2,1,28,10,14464582
+Tamil Nadu,Mumbai,3549,2,2,1,7,90654817
+Kerala,Ahmedabad,670,3,1,35,4,6350472
+Karnataka,Jaipur,1157,4,3,18,7,9732172
+Uttar Pradesh,Nashik,683,5,1,6,8,6963301
+Delhi,Chennai,4177,4,1,25,3,39537763
+Tamil Nadu,Kanpur,2852,2,1,14,13,15771837
+West Bengal,Bengaluru,4634,5,1,37,10,49276931
+Delhi,Udaipur,4590,4,3,2,2,28107819
+Rajasthan,Jodhpur,3025,4,3,37,7,15999925
+Rajasthan,Mumbai,4334,5,2,15,5,111425001
+Maharashtra,Durgapur,3593,2,1,1,5,15795843
+Karnataka,Lucknow,4551,4,1,30,14,27585643
+Kerala,Kozhikode,4288,5,2,27,5,26523561
+Uttar Pradesh,Kozhikode,1222,2,1,6,7,8052457
+Telangana,Pune,3215,5,2,29,9,28790813
+West Bengal,Thiruvananthapuram,3250,5,3,6,11,23233920
+Tamil Nadu,Varanasi,3346,4,2,35,8,18985452
+Kerala,Coimbatore,1274,2,1,28,6,10049153
+Delhi,Hubli,1530,4,2,23,7,9506006
+Rajasthan,Bengaluru,2735,1,3,38,9,28512543
+West Bengal,Udaipur,2114,1,1,3,14,12877444
+Telangana,Durgapur,3234,2,3,28,11,14557845
+Uttar Pradesh,Durgapur,1663,5,3,4,6,9931342
+Maharashtra,Pune,4240,4,2,28,1,36191325
+Telangana,Delhi NCR,503,4,3,29,4,8583366
+West Bengal,Warangal,460,2,1,28,8,3429004
+Telangana,Delhi NCR,4787,2,3,25,7,59138110
+West Bengal,Pune,1068,1,3,18,3,9662850
+West Bengal,Mumbai,4048,3,2,25,10,103364362
+Gujarat,Chennai,2881,2,3,36,3,27366688
+Tamil Nadu,Jaipur,1393,3,2,26,11,10332404
+Rajasthan,New Delhi,4800,2,2,29,3,87482564
+Gujarat,Pune,907,5,1,29,12,10063898
+Uttar Pradesh,Udaipur,1840,5,1,2,1,12930371
+Gujarat,Howrah,3175,1,1,6,10,16910259
+Karnataka,Kanpur,3491,1,1,8,1,18049451
+Karnataka,Pune,2137,3,2,12,6,18993215
+Rajasthan,Chennai,989,2,3,14,14,10791577
+Telangana,Pune,4059,4,1,4,14,35190392
+Tamil Nadu,Howrah,3249,1,1,28,1,16586074
+Rajasthan,Howrah,2403,4,1,34,5,14033621
+West Bengal,Surat,665,4,3,26,4,6841789
+Delhi,Kozhikode,3875,2,1,26,5,22409259
+Tamil Nadu,Bengaluru,4850,3,3,7,7,50808471
+Tamil Nadu,Udaipur,4499,2,2,31,6,26218355
+West Bengal,Madurai,4472,1,2,19,12,23418398
+West Bengal,Lucknow,4625,4,2,9,9,28260930
+Maharashtra,Kolkata,2678,2,3,12,6,23169369
+Rajasthan,Mysuru,1505,2,1,28,9,10308304
+West Bengal,Delhi NCR,4139,2,1,34,4,50632959
+Karnataka,Thiruvananthapuram,3035,1,1,7,1,18929317
+Uttar Pradesh,Kochi,3647,3,1,28,1,25133057
+Delhi,Chennai,1975,2,1,30,10,19297111
+Rajasthan,Nagpur,598,1,3,29,7,4309947
+Kerala,Surat,1256,4,2,21,13,10783745
+Karnataka,Durgapur,1414,5,1,20,13,8510583
+Telangana,Bengaluru,2805,1,2,11,13,29264077
+West Bengal,Jaipur,1774,5,3,10,3,13705359
+Kerala,Vadodara,4760,2,3,1,2,27697086
+West Bengal,Varanasi,4746,2,1,1,14,25367556
+Tamil Nadu,Nashik,4026,1,3,33,6,25225695
+Karnataka,Warangal,3771,5,2,2,6,20053632
+Tamil Nadu,Vadodara,3128,2,1,15,13,18613263
+Maharashtra,Udaipur,3150,4,1,3,7,19794747
+Tamil Nadu,Kolkata,2806,3,2,22,5,24560299
+Maharashtra,Lucknow,4070,3,1,19,8,24155664
+Maharashtra,Mysuru,3264,2,1,24,7,21076618
+Kerala,Jaipur,4894,5,2,29,2,32213112
+West Bengal,Kolkata,1249,2,1,17,1,11268707
+Telangana,Udaipur,4903,5,1,10,13,30043698
+Tamil Nadu,Vadodara,3150,4,2,28,14,19987730
+Karnataka,Thiruvananthapuram,465,5,3,16,9,6376608
+Maharashtra,Warangal,3786,2,2,25,5,18304804
+West Bengal,Kochi,2809,4,1,22,12,20839044
+Delhi,Kozhikode,1219,1,2,19,11,8004732
+Rajasthan,Hubli,413,3,1,1,5,3809587
+Kerala,Mysuru,3804,2,1,23,12,24181893
+Telangana,Varanasi,1291,2,2,30,10,8123113
+Gujarat,Thiruvananthapuram,4139,2,1,26,4,25782981
+Kerala,Varanasi,1558,4,3,1,2,10596235
+Delhi,Durgapur,3726,1,1,13,5,15631154
+Rajasthan,Pune,814,5,2,3,2,9568552
+Delhi,Kanpur,3496,1,3,12,12,18915313
+Tamil Nadu,Lucknow,4734,4,3,35,7,28747084
+Maharashtra,Nagpur,2884,2,1,34,11,15762177
+Telangana,Mysuru,367,3,2,7,9,4474122
+Uttar Pradesh,Madurai,1896,2,1,1,9,10923657
+Maharashtra,Mumbai,4778,5,1,5,11,122683374
+Uttar Pradesh,Chennai,318,3,2,30,6,4775766
+Rajasthan,Vadodara,3030,2,2,9,1,17909731
+West Bengal,Nagpur,3821,3,1,20,13,21078412
+Gujarat,Delhi NCR,872,1,3,9,6,11741022
+Karnataka,Bengaluru,2558,4,1,22,5,27748939
+Maharashtra,Vadodara,3202,2,3,2,4,19400614
+Telangana,Jodhpur,950,5,1,31,12,6969329
+Delhi,Kanpur,2887,1,2,19,6,15543009
+Telangana,Kochi,3562,2,3,9,6,24961012
+Rajasthan,Ahmedabad,1638,1,2,28,14,12423869
+Uttar Pradesh,Coimbatore,3934,5,2,33,6,30405977
+Delhi,Surat,3127,2,2,36,2,21647829
+Karnataka,New Delhi,2517,5,2,19,14,48399984
+Karnataka,Surat,3839,3,2,7,7,27320816
+Maharashtra,Coimbatore,1337,5,1,6,14,12400069
+Rajasthan,Lucknow,4683,3,3,5,4,28055077
+West Bengal,Madurai,4278,2,1,10,13,23141855
+Rajasthan,Chennai,3261,3,1,17,12,31507396
+Uttar Pradesh,Mysuru,3526,2,1,28,9,22667530
+Telangana,Lucknow,1398,2,2,24,10,9267728
+Karnataka,Thiruvananthapuram,2624,4,1,20,2,18038927
+Telangana,Thiruvananthapuram,1239,2,3,2,5,9089801
+Telangana,Hubli,4016,3,1,17,14,20120359
+Telangana,Nashik,3714,4,2,23,4,24689637
+Karnataka,New Delhi,1748,4,3,37,9,34034709
+Kerala,Jaipur,870,2,3,9,4,7045414
+Tamil Nadu,Mysuru,3204,5,3,26,8,22581679
+Uttar Pradesh,Jodhpur,2805,5,3,11,8,16068060
+Kerala,Hubli,1217,4,1,6,6,7960238
+Uttar Pradesh,Kolkata,2174,2,2,16,6,18939831
+Delhi,Kolkata,1978,5,3,0,11,19240220
+Rajasthan,Howrah,915,2,3,25,8,6400536
+Rajasthan,Warangal,4801,2,2,14,12,23559962
+Gujarat,Mysuru,2049,4,1,32,13,14756154
+Rajasthan,Ahmedabad,4125,4,3,36,12,31541951
+Karnataka,Chennai,4488,1,1,30,10,41422502
+West Bengal,Thiruvananthapuram,2777,5,1,34,9,19420306
+Maharashtra,Vadodara,3805,5,1,0,5,24035834
+Gujarat,Delhi NCR,3775,5,1,7,11,48345795
+Maharashtra,Madurai,4829,3,3,11,1,26369934
+Uttar Pradesh,Pune,1435,2,3,18,1,12875223
+Maharashtra,Bengaluru,4300,4,1,24,2,44935205
+Maharashtra,Howrah,674,5,1,31,10,6061082
+Gujarat,Nagpur,506,1,2,11,10,3778566
+Delhi,Hyderabad,1619,5,2,12,5,16928737
+Telangana,Nagpur,1441,2,2,27,4,8649096
+Rajasthan,Kochi,4927,2,3,0,1,33512219
+Rajasthan,Ahmedabad,2990,4,2,5,4,23328737
+Karnataka,Coimbatore,3555,3,3,7,4,27022271
+Gujarat,Mysuru,389,4,3,3,10,5374608
+Karnataka,Delhi NCR,4408,5,3,4,4,56137676
+West Bengal,Mumbai,3320,1,3,24,1,83777839
+West Bengal,Thiruvananthapuram,2157,4,2,21,9,15692075
+Karnataka,Mumbai,1104,3,1,27,14,29632069
+Gujarat,Jodhpur,1244,4,1,38,3,7550075
+Karnataka,Mysuru,3089,2,1,22,13,19901745
+Rajasthan,New Delhi,4175,5,2,3,4,78146298
+Kerala,Thiruvananthapuram,1910,5,1,3,5,14273709
+Tamil Nadu,Howrah,3223,5,2,20,13,19419431
+Maharashtra,Coimbatore,4182,5,2,36,13,32335798
+Tamil Nadu,New Delhi,3521,5,2,1,7,66525252
+Gujarat,Nashik,4691,5,1,6,6,31058855
+Tamil Nadu,Delhi NCR,2687,1,1,15,5,33215467
+West Bengal,Warangal,1241,3,1,16,8,7539338
+Uttar Pradesh,Udaipur,2866,5,3,19,14,19193013
+Maharashtra,Surat,1275,3,2,22,1,10092447
+Telangana,Hubli,1254,5,3,33,7,8743697
+Gujarat,Madurai,1562,4,2,10,12,10528819
+Maharashtra,Coimbatore,1243,5,1,33,6,11526505
+Tamil Nadu,Warangal,2502,2,2,32,11,12652698
+West Bengal,Jodhpur,3627,1,2,25,5,17036876
+Delhi,Howrah,4574,4,3,1,7,25885261
+Kerala,Mumbai,2559,4,2,22,3,66341591
+Telangana,Hyderabad,2128,2,1,21,1,18976786
+Kerala,Jodhpur,1557,5,2,33,9,9939505
+Maharashtra,Jaipur,764,1,2,14,2,5462850
+West Bengal,Jaipur,3594,4,2,9,13,24502624
+West Bengal,Hyderabad,1530,1,3,14,10,14427767
+Tamil Nadu,Pune,2954,4,2,28,3,26096727
+Rajasthan,Nashik,1184,5,2,22,8,10299377
+Tamil Nadu,Thiruvananthapuram,4105,4,3,16,12,27743166
+Rajasthan,Delhi NCR,4156,4,3,8,10,52784529
+Rajasthan,Varanasi,3435,3,3,35,9,19416496
+Telangana,Kochi,1224,5,3,8,13,11376919
+Tamil Nadu,Jodhpur,4889,2,1,15,3,23346177
+Delhi,Kochi,1846,2,1,35,6,13147382
+Karnataka,New Delhi,1394,5,2,32,7,28031870
+Karnataka,Kanpur,2711,2,1,30,1,14374407
+Tamil Nadu,Nagpur,2917,5,2,5,14,17808809
+Tamil Nadu,Mumbai,1062,2,1,9,7,28089373
+Kerala,Nashik,2623,3,3,15,4,17730176
+Telangana,Kanpur,4445,2,3,3,5,23939825
+Tamil Nadu,Vadodara,3075,4,1,21,8,19498976
+Kerala,Pune,4959,5,1,12,4,42349555
+Rajasthan,Varanasi,3455,1,2,15,4,18028145
+West Bengal,New Delhi,4270,1,2,28,8,77777289
+West Bengal,Nagpur,2340,5,2,5,5,14738874
+Rajasthan,Kozhikode,883,3,3,25,13,7270907
+Gujarat,Thiruvananthapuram,4631,2,3,10,6,29443788
+Kerala,Kozhikode,2403,3,3,23,12,15525727
+Kerala,Hubli,2242,1,3,28,11,11340994
+Rajasthan,Vadodara,4755,5,2,2,14,29535803
+Delhi,Delhi NCR,409,5,3,9,5,8119744
+Uttar Pradesh,Ahmedabad,491,3,3,0,1,5556598
+Maharashtra,Delhi NCR,1203,3,3,25,7,16743488
+Rajasthan,Surat,1161,2,3,11,6,9521463
+Tamil Nadu,Thiruvananthapuram,1383,4,1,13,2,10341352
+Tamil Nadu,Madurai,949,4,2,24,11,7507468
+Telangana,Kanpur,4434,2,2,7,7,24006219
+Rajasthan,Coimbatore,3911,4,3,3,6,30273710
+Telangana,Pune,936,1,1,27,5,8137770
+Rajasthan,Kolkata,1336,4,2,6,8,13567313
+Kerala,Madurai,4431,2,2,9,5,23800528
+Maharashtra,Madurai,2448,4,3,35,11,14793512
+Kerala,Hubli,4165,5,3,1,2,22131782
+Uttar Pradesh,Jaipur,3457,3,2,25,6,22654572
+West Bengal,Lucknow,3887,1,2,13,14,22572275
+Karnataka,Pune,3594,5,1,15,12,31680743
+Rajasthan,Udaipur,4561,5,2,16,1,28023286
+Uttar Pradesh,Nagpur,2730,2,2,21,5,15281731
+West Bengal,Madurai,2179,3,3,3,14,13344858
+Gujarat,Thiruvananthapuram,4266,3,2,18,6,27470800
+Maharashtra,Varanasi,4013,1,3,1,7,21405364
+Telangana,Howrah,4426,2,2,38,14,23714531
+Telangana,Jaipur,4406,1,2,8,2,27343232
+Kerala,Thiruvananthapuram,2311,4,2,18,1,16140639
+Tamil Nadu,Lucknow,3673,5,1,15,6,22984371
+West Bengal,Varanasi,2443,1,3,24,3,13144095
+Gujarat,Mumbai,2800,5,1,17,5,72615548
+Uttar Pradesh,Jaipur,4881,2,2,22,12,30856450
+Maharashtra,Nagpur,1589,4,1,20,11,10350669
+West Bengal,Vadodara,1747,2,3,10,13,11750815
+Gujarat,Pune,3499,4,2,38,2,30219558
+Karnataka,Hubli,2243,4,1,3,1,12186571
+Rajasthan,Surat,3483,5,1,24,1,25062308
+Telangana,Kolkata,3516,2,3,31,13,29796591
+Uttar Pradesh,Ahmedabad,3436,2,1,29,11,25486213
+Telangana,Varanasi,3618,1,3,25,4,19206441
+Uttar Pradesh,Coimbatore,3082,2,2,35,10,23033513
+Kerala,Kanpur,1290,1,2,33,13,7710812
+Tamil Nadu,Jodhpur,2453,3,1,8,2,12907123
+Uttar Pradesh,Howrah,525,3,2,11,1,4363752
+Telangana,Udaipur,1076,3,2,1,6,8044080
+Kerala,Durgapur,3137,2,1,37,14,13895885
+Uttar Pradesh,New Delhi,987,2,2,4,4,19503625
+Karnataka,Madurai,829,1,1,4,10,5252892
+Tamil Nadu,Coimbatore,3742,4,3,21,13,29037325
+Uttar Pradesh,Kolkata,2453,1,3,4,12,21051156
+Kerala,Kochi,1594,3,3,3,7,12823960
+West Bengal,Nagpur,1826,1,1,8,11,10110263
+Delhi,Mumbai,3196,4,1,28,6,82301140
+Gujarat,Vadodara,3403,2,2,21,5,20055752
+Delhi,Kozhikode,2740,1,2,26,10,16128632
+Delhi,Howrah,4435,3,2,9,12,24621999
+Maharashtra,Pune,4102,3,2,15,13,34882575
+Karnataka,Pune,1144,2,2,9,12,11036348
+West Bengal,Nagpur,746,1,1,5,12,4691952
+Rajasthan,Mysuru,4215,4,1,4,12,27833323
+Uttar Pradesh,Lucknow,3409,2,3,5,2,20381714
+Gujarat,Thiruvananthapuram,1534,1,3,24,5,10278944
+Tamil Nadu,Kolkata,526,5,3,3,9,7688448
+West Bengal,Bengaluru,4443,3,3,39,9,46587156
+Telangana,Delhi NCR,3259,4,1,31,2,41040712
+Rajasthan,Hubli,2130,4,1,34,7,11883581
+Maharashtra,Vadodara,4079,4,1,9,10,24971629
+Maharashtra,Thiruvananthapuram,486,3,2,33,14,5135825
+West Bengal,Mumbai,3177,1,2,35,4,80229522
+Kerala,Mysuru,2835,2,3,5,13,18867903
+Delhi,Jodhpur,2232,1,2,15,13,11308776
+Telangana,Jodhpur,3224,2,1,18,3,15504863
+Maharashtra,Nagpur,1148,4,3,33,11,8615525
+Gujarat,Nashik,2332,1,3,24,1,14992692
+Maharashtra,Varanasi,1552,4,2,30,3,9821467
+Tamil Nadu,Kanpur,2181,5,3,16,11,14465098
+Uttar Pradesh,Kolkata,569,4,2,29,9,7198045
+Maharashtra,Delhi NCR,1930,4,2,38,14,25765445
+Tamil Nadu,Kolkata,4705,2,3,30,9,39576830
+West Bengal,Jaipur,3503,5,2,18,7,24121614
+West Bengal,Nagpur,1874,4,2,34,3,11727324
+Rajasthan,Kanpur,3192,4,2,28,13,18449903
+Maharashtra,Jaipur,1995,5,2,0,3,15186099
+Gujarat,Jaipur,3558,5,3,3,4,24437755
+Maharashtra,Warangal,3562,1,1,27,7,16930961
+Gujarat,Vadodara,1745,2,1,17,7,11041737
+Karnataka,Warangal,519,5,2,25,12,5541594
+Rajasthan,Nashik,352,5,2,39,12,5280463
+Karnataka,Madurai,2057,3,2,18,14,12590084
+Maharashtra,Durgapur,1966,5,1,5,2,10589112
+Rajasthan,Bengaluru,3085,2,2,0,12,32678714
+Karnataka,Hubli,1019,4,3,7,5,7257044
+Delhi,Nagpur,705,4,3,32,7,6039437
+Maharashtra,Thiruvananthapuram,2594,4,3,20,7,18469113
+Karnataka,Hyderabad,371,4,1,23,6,5330501
+Delhi,Kolkata,2353,3,2,24,10,20871725
+Delhi,Ahmedabad,1529,5,2,18,10,14100928
+West Bengal,Surat,1867,4,2,28,12,14666175
+Maharashtra,Mumbai,3982,1,1,9,8,100454266
+Delhi,Delhi NCR,3253,4,1,11,3,41347380
+West Bengal,Kochi,4782,5,1,32,1,33647741
+Karnataka,Kochi,998,4,1,6,3,8792196
+Tamil Nadu,Jodhpur,1126,3,3,16,11,7441974
+Maharashtra,Kochi,648,2,1,9,2,5321656
+Rajasthan,Kochi,4208,2,1,30,2,28448508
+Gujarat,Pune,607,5,1,5,14,7913071
+Gujarat,Lucknow,3716,2,2,16,14,22334554
+Karnataka,Warangal,2634,2,2,36,2,12944168
+Kerala,Delhi NCR,3109,1,2,17,5,38231092
+Kerala,Warangal,3858,5,3,25,13,20569473
+Karnataka,Nashik,4778,5,3,15,1,31709472
+Delhi,Jaipur,3777,2,1,7,10,24398297
+Maharashtra,Mysuru,4920,2,2,23,4,30862349
+Gujarat,Nagpur,2986,2,3,12,14,17010646
+Gujarat,Surat,3285,3,2,28,10,23288175
+Delhi,Warangal,575,4,3,31,5,5045884
+Gujarat,Kochi,2847,3,3,23,2,20353729
+Rajasthan,Vadodara,3064,5,1,15,5,19541049
+Maharashtra,Durgapur,636,1,1,10,10,3627220
+Uttar Pradesh,Kanpur,2273,4,3,31,4,14006301
+Gujarat,Mysuru,3279,1,1,5,8,20744319
+Karnataka,Lucknow,4876,5,3,34,1,29533711
+Rajasthan,Warangal,4268,5,3,32,12,22396090
+Gujarat,Varanasi,1210,1,2,17,5,7185465
+Rajasthan,Delhi NCR,2296,1,1,36,14,28393974
+West Bengal,Jodhpur,3429,1,1,12,14,16599109
+Uttar Pradesh,Udaipur,4504,5,1,9,11,27976430
+Telangana,Howrah,4057,2,2,36,12,21679795
+Karnataka,Kanpur,627,1,2,25,10,4455283
+Karnataka,Surat,2099,4,2,16,1,15943755
+Maharashtra,Warangal,614,5,1,0,10,5866845
+Rajasthan,Surat,3845,3,1,24,10,27064630
+Delhi,Nagpur,1434,3,1,33,4,8877540
+Karnataka,Chennai,3046,4,2,38,8,29951322
+Rajasthan,Surat,1820,2,2,9,1,13262889
+Rajasthan,Hubli,455,1,3,19,11,3511732
+Tamil Nadu,Thiruvananthapuram,2024,5,2,6,2,15137730
+Tamil Nadu,Vadodara,3643,1,3,15,1,21039926
+Telangana,Hyderabad,1186,5,1,36,11,13062781
+West Bengal,Bengaluru,3373,3,2,28,7,35898244
+Telangana,Warangal,3105,1,1,11,2,14691833
+Gujarat,Hubli,1021,4,1,16,1,6533066
+Delhi,Kochi,1212,2,1,19,12,9493866
+Gujarat,Thiruvananthapuram,3657,4,1,25,6,24340767
+Kerala,Jodhpur,1170,2,2,18,6,6958218
+Gujarat,Kanpur,4408,1,1,11,10,23004974
+Maharashtra,Thiruvananthapuram,797,1,3,20,2,5928228
+Gujarat,Surat,2056,2,2,33,1,14454951
+Telangana,Kolkata,1417,3,1,6,14,13524595
+Karnataka,Vadodara,3709,5,2,34,10,23638997
+Karnataka,Warangal,3128,4,3,14,3,16590417
+Tamil Nadu,Lucknow,1947,4,1,0,10,13538743
+Delhi,Delhi NCR,3283,4,3,25,14,42225729
+Delhi,Jaipur,442,1,1,34,5,3201570
+Maharashtra,Kozhikode,3061,4,3,24,6,19500239
+Telangana,Nashik,3735,5,1,14,3,25207251
+Tamil Nadu,Mysuru,4960,5,2,21,9,32859865
+Kerala,Durgapur,2731,2,1,5,11,12769912
+Delhi,Hubli,4812,1,2,14,5,22779983
+Karnataka,Mumbai,2148,5,1,23,13,56559241
+Gujarat,Lucknow,2996,3,1,20,2,17901397
+Gujarat,Vadodara,2017,1,3,6,10,12441204
+Tamil Nadu,Kanpur,3372,1,3,28,6,18058586
+Telangana,Warangal,1367,5,3,31,12,9436360
+Telangana,Coimbatore,3086,3,1,31,8,23321576
+West Bengal,Jaipur,4091,2,1,4,11,26015765
+Uttar Pradesh,Nagpur,1588,5,1,3,6,11087972
+Delhi,Hubli,4171,3,2,21,4,20469502
+Telangana,Kochi,2106,1,2,17,6,14778853
+Karnataka,Warangal,1804,3,1,34,8,9951534
+Tamil Nadu,Hubli,3608,1,3,16,8,17551508
+Kerala,Nashik,3251,5,3,23,13,22934446
+West Bengal,Kochi,371,5,3,1,10,6047120
+Rajasthan,Nashik,1990,4,1,12,2,13926641
+Maharashtra,Thiruvananthapuram,1644,4,3,14,8,12635119
+Kerala,Mysuru,3603,4,1,4,6,24155768
+Rajasthan,Pune,3413,5,2,2,2,30093966
+Gujarat,Hubli,1182,2,3,36,1,6629422
+Maharashtra,Kozhikode,4534,5,2,36,6,27742261
+Delhi,Warangal,2962,3,3,36,13,15440301
+Karnataka,Udaipur,1804,5,1,2,7,12867123
+Maharashtra,Hubli,2763,5,1,34,14,15433827
+Uttar Pradesh,Lucknow,2853,1,1,22,14,16706124
+Rajasthan,Jodhpur,1032,1,1,27,10,5378959
+Delhi,Howrah,2048,1,3,29,5,11412946
+Uttar Pradesh,Kozhikode,4224,5,2,17,14,26386125
+Gujarat,Durgapur,723,2,1,35,10,4427939
+Uttar Pradesh,Howrah,3778,3,3,32,8,20897215
+West Bengal,Madurai,1891,3,2,25,11,11460046
+West Bengal,Nagpur,4785,2,1,39,13,25268265
+Tamil Nadu,Coimbatore,4737,2,2,16,12,35055737
+Kerala,Warangal,792,3,1,39,9,5293741
+Kerala,Ahmedabad,491,4,2,6,4,5944198
+Delhi,Jaipur,798,1,2,7,7,6109180
+Gujarat,Jaipur,1556,1,1,30,8,10308008
+Telangana,New Delhi,2268,3,3,11,13,43234333
+West Bengal,Howrah,4622,2,2,30,6,24326772
+Delhi,Vadodara,2486,4,1,18,2,15644943
+Telangana,New Delhi,1116,3,2,9,7,22379012
+Kerala,Nagpur,3520,1,2,38,13,18731999
+Tamil Nadu,Madurai,1773,5,3,11,9,12258290
+Uttar Pradesh,Mumbai,1386,2,2,19,5,36011124
+West Bengal,Jaipur,4499,5,2,36,2,29753349
+Delhi,Kozhikode,2174,3,1,6,4,13733031
+Maharashtra,Hubli,1170,1,1,13,3,5999051
+Telangana,Kozhikode,2342,4,3,10,4,15406874
+Uttar Pradesh,Hubli,572,5,2,6,10,5845007
+West Bengal,Nashik,1329,4,2,28,7,10245301
+Kerala,Nagpur,3518,1,2,9,10,19020161
+Gujarat,Durgapur,4369,5,3,28,8,20539319
+Telangana,Pune,1351,4,2,8,1,13198688
+Kerala,Lucknow,4333,4,1,35,13,26198791
+West Bengal,Mumbai,1873,5,3,9,8,50319599
+Telangana,Mysuru,3490,1,1,18,5,21645184
+Uttar Pradesh,Hyderabad,4688,4,1,30,12,42367177
+West Bengal,Jodhpur,4097,3,3,16,7,20715932
+Rajasthan,Kolkata,3589,5,1,8,11,32001068
+Delhi,Mysuru,4047,2,2,32,11,25694735
+Uttar Pradesh,Madurai,2405,2,3,33,1,13479925
+Telangana,Udaipur,607,1,1,23,2,3949707
+Gujarat,Madurai,3659,3,2,8,1,20353175
+Kerala,Warangal,3476,4,2,6,5,18160305
+Maharashtra,Kolkata,1551,2,1,15,14,13956713
+Kerala,Kolkata,3047,1,2,18,14,25504049
+Telangana,Hubli,1817,3,3,38,6,10264274
+Kerala,Surat,1678,3,1,5,10,12922488
+Delhi,Varanasi,2261,1,2,10,9,12489278
+West Bengal,Vadodara,4605,1,2,11,8,26635933
+Maharashtra,Kozhikode,3163,4,1,12,7,19907597
+Karnataka,Udaipur,2956,1,1,11,12,17511076
+Telangana,Mysuru,2794,4,1,20,5,18955140
+Tamil Nadu,Jaipur,4867,4,1,9,14,31870946
+Karnataka,Surat,4305,5,3,19,3,30921430
+Kerala,Delhi NCR,3863,3,1,35,9,48142988
+Telangana,Vadodara,1222,3,3,27,13,9114211
+Rajasthan,Kanpur,4532,3,3,23,5,24892802
+Tamil Nadu,Kozhikode,4762,5,1,4,3,28853165
+Maharashtra,Surat,3259,4,3,36,3,23716425
+Gujarat,Nashik,483,4,1,11,3,5078931
+Rajasthan,Jodhpur,3658,1,1,34,14,17150164
+Karnataka,Bengaluru,1698,5,2,39,6,19694946
+West Bengal,Thiruvananthapuram,3096,1,1,1,1,19327985
+Delhi,Thiruvananthapuram,836,5,2,38,11,8225724
+Gujarat,Nashik,1573,1,3,8,4,10691442
+Rajasthan,Udaipur,3267,2,2,21,13,19819895
+West Bengal,Madurai,3349,3,3,4,8,19025773
+West Bengal,Hyderabad,1396,3,1,11,3,13439939
+Telangana,Nagpur,1605,4,3,0,5,11074330
+Rajasthan,Udaipur,1215,2,3,21,2,8333119
+Maharashtra,Madurai,3381,3,1,37,2,18386442
+Kerala,Pune,4547,4,3,18,11,39370962
+Tamil Nadu,Lucknow,1328,2,1,15,13,8925479
+Tamil Nadu,Pune,2277,3,2,30,7,20283152
+Karnataka,Kochi,3654,1,1,2,10,24802745
+Karnataka,Jodhpur,2811,5,1,22,3,15253720
+Tamil Nadu,Hubli,570,2,3,17,5,4301445
+Maharashtra,Mumbai,1486,4,2,25,3,39515721
+Delhi,Mysuru,4855,2,1,12,6,30383916
+Uttar Pradesh,Jodhpur,4500,4,2,17,13,22915148
+Kerala,Delhi NCR,4064,2,2,2,10,50507314
+Delhi,Delhi NCR,2698,4,3,22,3,35009349
+Telangana,Udaipur,4829,3,1,2,8,28553083
+Uttar Pradesh,Kanpur,4535,1,3,24,2,23519715
+Uttar Pradesh,Ahmedabad,4482,3,1,26,3,33000576
+Rajasthan,Durgapur,2011,1,2,26,8,8940680
+Maharashtra,Kozhikode,2530,3,1,38,8,15463400
+Maharashtra,Madurai,428,3,1,24,1,3557345
+Uttar Pradesh,Delhi NCR,1569,2,2,23,8,20396418
+Rajasthan,Varanasi,3972,5,2,7,10,23077110
+Kerala,Kochi,1901,4,1,8,2,14496620
+Uttar Pradesh,Mysuru,4270,4,3,36,12,28450706
+Gujarat,Surat,4544,4,1,29,7,31614510
+Karnataka,Thiruvananthapuram,927,1,2,18,6,6443608
+Karnataka,Chennai,4097,4,3,15,2,39537326
+Delhi,Mumbai,2344,4,2,23,5,61055699
+Telangana,Kanpur,3852,2,2,20,7,20636883
+Karnataka,Kozhikode,2641,3,3,35,8,16677999
+West Bengal,Hyderabad,3514,4,2,39,3,31995916
+Delhi,Durgapur,549,5,2,38,1,4795995
+Karnataka,Nagpur,3225,4,2,5,13,18786094
+Telangana,Mysuru,1274,1,2,4,7,9049623
+Maharashtra,Warangal,1625,1,2,13,13,8395144
+Maharashtra,Nagpur,1283,1,2,3,5,7567380
+Kerala,Howrah,1188,4,2,7,5,8405834
+Uttar Pradesh,Hyderabad,3237,2,2,23,7,29205626
+Gujarat,Vadodara,2417,5,2,10,1,15996248
+Maharashtra,Lucknow,2972,4,1,16,8,18907165
+Rajasthan,Durgapur,1626,2,1,20,12,7866651
+Karnataka,Hyderabad,770,2,2,25,14,8293951
+Rajasthan,Kozhikode,2287,4,1,26,10,14847169
+Telangana,Delhi NCR,390,4,3,15,5,7341233
+Maharashtra,Durgapur,829,2,1,25,8,4754683
+Gujarat,Warangal,4359,2,2,32,10,21392023
+Telangana,Durgapur,3073,2,2,30,10,13971889
+West Bengal,Mysuru,1986,4,1,5,5,14286505
+West Bengal,Coimbatore,491,2,2,7,12,5300670
+Rajasthan,Vadodara,2286,1,3,6,7,14059699
+Uttar Pradesh,Thiruvananthapuram,3923,4,3,33,10,26502289
+Delhi,Mumbai,2485,1,2,13,3,63139827
+Uttar Pradesh,Varanasi,4740,3,3,15,2,25575741
+Kerala,Bengaluru,1308,4,3,8,6,15853358
+Uttar Pradesh,Jaipur,4083,3,1,9,5,26161599
+Kerala,Jaipur,4598,2,3,16,9,29406513
+Kerala,Durgapur,4968,2,1,11,10,21551437
+Gujarat,Chennai,4587,5,2,5,4,44410533
+Maharashtra,Coimbatore,2352,2,1,18,11,18058462
+Gujarat,Udaipur,3608,3,2,28,3,21679199
+Kerala,Hubli,2016,2,2,5,9,10793164
+Telangana,Hubli,610,4,2,24,8,5187579
+West Bengal,Lucknow,4838,2,2,23,6,28016392
+Kerala,New Delhi,1560,5,2,24,1,30694817
+Gujarat,Durgapur,4232,2,1,15,14,18282642
+Telangana,Hubli,3568,3,2,15,10,18115321
+Gujarat,Durgapur,884,3,3,5,13,6228112
+Uttar Pradesh,Lucknow,3099,2,3,36,12,18803865
+Karnataka,Jaipur,659,3,2,20,11,6056770
+Rajasthan,Surat,3166,3,3,3,1,22652043
+Delhi,Kochi,2311,5,1,33,12,17947554
+Gujarat,Bengaluru,4306,4,1,27,6,45461906
+Delhi,Jodhpur,1925,5,2,37,13,11606683
+Tamil Nadu,Hubli,3064,1,2,27,3,14485159
+Gujarat,Bengaluru,1190,5,2,16,3,14877871
+Karnataka,Hyderabad,1031,2,3,13,6,10407320
+Delhi,Coimbatore,4261,4,3,6,13,32776062
+Kerala,Warangal,2804,2,1,21,3,13772273
+Gujarat,Surat,914,1,3,0,13,7368476
+Maharashtra,Coimbatore,4106,4,1,28,11,31104063
+Rajasthan,Hyderabad,2019,3,3,30,10,19477669
+Karnataka,Warangal,1887,5,1,29,6,11121855
+Delhi,Hyderabad,1911,2,2,14,5,17623547
+Karnataka,Mumbai,1196,1,3,17,4,30971868
+Telangana,Mysuru,577,3,1,34,8,5025881
+Rajasthan,Madurai,4947,5,3,29,2,27460668
+Kerala,Surat,1936,3,2,33,12,14685789
+Gujarat,Madurai,2458,5,1,10,14,15355384
+Gujarat,Mysuru,2732,4,3,26,11,19060106
+Gujarat,Mysuru,4204,3,3,23,7,27467830
+Rajasthan,Kozhikode,3562,3,2,34,4,21428873
+Maharashtra,Jaipur,1749,3,2,38,2,12043354
+Tamil Nadu,Hyderabad,4800,4,1,7,7,43150320
+West Bengal,Madurai,1532,1,3,17,13,9207057
+Uttar Pradesh,Kozhikode,4417,5,3,12,1,27445046
+Delhi,Howrah,977,3,2,23,4,6676649
+Maharashtra,Mumbai,2958,4,2,22,9,76746074
+Kerala,Hyderabad,2328,1,1,11,14,20846354
+Delhi,Varanasi,4058,5,3,29,4,23269290
+Gujarat,Bengaluru,4924,4,3,30,12,51899739
+Karnataka,Thiruvananthapuram,2337,5,1,27,13,17000765
+Kerala,Varanasi,2949,3,1,21,3,16451651
+Delhi,New Delhi,956,1,2,27,10,18315375
+Gujarat,Mysuru,465,4,2,12,10,5472552
+Delhi,Kanpur,4891,1,1,24,2,24894059
+Karnataka,Kochi,889,3,1,6,14,7874239
+Gujarat,Warangal,4824,1,3,5,3,22843064
+Tamil Nadu,Jodhpur,3121,1,1,23,1,14602398
+Maharashtra,Hyderabad,4558,2,1,18,10,40193514
+Telangana,Kolkata,1562,1,3,18,8,13965824
+Uttar Pradesh,Jodhpur,371,5,1,35,1,3895030
+Rajasthan,Durgapur,3816,4,2,8,3,17775348
+Uttar Pradesh,Kolkata,3880,2,2,35,14,32405305
+Kerala,Vadodara,568,4,3,37,3,5413097
+Uttar Pradesh,Ahmedabad,2076,4,1,39,13,16895805
+Gujarat,Ahmedabad,2762,3,2,28,2,21072339
+Tamil Nadu,Pune,1568,3,2,23,14,14566044
+Telangana,Nashik,1315,2,2,4,5,9430436
+Maharashtra,Mumbai,3022,3,2,25,10,77589363
+Maharashtra,Nashik,1383,3,1,13,3,10138961
+Karnataka,Ahmedabad,4401,3,1,38,3,32180038
+Rajasthan,New Delhi,706,4,1,28,8,14874666
+Delhi,Surat,3376,2,1,5,4,23375053
+Tamil Nadu,Kolkata,1285,4,2,6,4,12642525
+Delhi,Thiruvananthapuram,3903,5,3,36,3,26220293
+Telangana,Mysuru,4785,4,3,17,11,31541046
+Uttar Pradesh,Vadodara,1009,5,2,22,1,8116903
+Maharashtra,Durgapur,2918,1,2,37,8,12570265
+Telangana,Mumbai,1711,1,3,0,1,44122046
+Uttar Pradesh,Madurai,4921,5,3,3,7,27956605
+Maharashtra,Varanasi,1785,5,2,34,5,11778626
+Uttar Pradesh,Surat,3250,4,2,22,4,23457018
+Rajasthan,Kolkata,4951,5,1,26,4,42333648
+Tamil Nadu,Hubli,3234,2,1,25,8,15813551
+Kerala,Bengaluru,4414,1,3,7,11,45787859
+Telangana,Pune,4970,1,2,15,11,40969327
+Telangana,Kozhikode,1303,5,3,2,13,10583355
+West Bengal,Hubli,2766,3,1,31,14,14178721
+Gujarat,Chennai,2766,3,1,4,6,26765597
+Rajasthan,Pune,2238,5,3,19,14,21286922
+Rajasthan,Surat,2239,2,1,13,12,16286303
+Delhi,Coimbatore,1935,3,2,31,1,15281867
+Uttar Pradesh,Hyderabad,1998,5,3,25,14,20299811
+Gujarat,Chennai,4827,2,2,5,10,45353429
+Tamil Nadu,Warangal,2391,2,2,35,8,12015039
+Tamil Nadu,Ahmedabad,2195,4,1,39,13,17591360
+Rajasthan,Surat,4540,2,2,4,14,31533284
+Tamil Nadu,Udaipur,3698,3,3,12,2,22371383
+West Bengal,Hubli,1373,3,2,31,6,8102815
+Telangana,Kanpur,2702,5,2,15,9,16841324
+Karnataka,Bengaluru,3512,5,2,0,1,38249129
+Kerala,Thiruvananthapuram,4337,2,2,12,6,27750125
+Delhi,Nagpur,1451,1,2,10,8,8553078
+Uttar Pradesh,Vadodara,2745,4,1,7,10,17920899
+Kerala,Delhi NCR,2256,1,3,24,13,28503619
+Uttar Pradesh,Kochi,4858,2,1,39,2,32481202
+Maharashtra,Jaipur,4207,2,3,31,5,26903721
+Kerala,Pune,1107,1,3,23,6,10084040
+Karnataka,Kozhikode,486,4,3,27,5,5341152
+Rajasthan,Delhi NCR,4824,1,3,13,3,59015940
+West Bengal,Nagpur,1607,5,3,2,4,11157756
+Telangana,Howrah,2584,3,2,35,7,14821330
+Telangana,Mysuru,1057,5,1,26,4,8862730
+West Bengal,Pune,4531,3,1,19,9,38090702
+Gujarat,Durgapur,4154,2,2,14,11,18357731
+Maharashtra,Hubli,4566,4,3,26,12,23495984
+Uttar Pradesh,Madurai,2506,1,1,27,14,13472584
+Karnataka,Nagpur,3858,4,2,24,13,22050767
+Tamil Nadu,Coimbatore,1880,1,2,32,13,14365447
+Kerala,Mumbai,1261,5,1,13,10,34703206
+Maharashtra,Jodhpur,4147,5,1,7,2,21248190
+Kerala,Hyderabad,3875,1,3,13,5,34166154
+Karnataka,Kolkata,1175,4,3,0,8,12298980
+Delhi,Varanasi,2718,1,1,15,14,14837306
+Delhi,New Delhi,4498,2,3,17,5,82751410
+Maharashtra,Jaipur,1301,5,2,6,10,11107080
+Rajasthan,Durgapur,3684,2,3,14,12,16845787
+Karnataka,Kanpur,4366,5,3,23,8,24958704
+Karnataka,Jodhpur,3145,5,2,12,8,17374653
+West Bengal,Lucknow,1781,3,3,8,9,12445018
+Rajasthan,Kanpur,3601,2,2,14,10,19835526
+Uttar Pradesh,Delhi NCR,957,2,3,34,6,13049134
+Uttar Pradesh,Thiruvananthapuram,3080,3,1,23,12,20601753
+Tamil Nadu,Jaipur,722,4,3,32,4,6658698
+Telangana,Udaipur,3981,2,1,15,12,23508754
+Delhi,Coimbatore,4566,1,1,7,11,33269410
+Uttar Pradesh,Ahmedabad,3010,3,1,28,3,22571458
+Rajasthan,Nashik,752,2,1,22,12,6007192
+Karnataka,Nagpur,2697,4,1,30,14,15927282
+Uttar Pradesh,Hyderabad,2275,2,2,39,5,20707445
+Karnataka,Jodhpur,1957,5,2,13,6,12052656
+Uttar Pradesh,Hubli,2841,1,2,29,3,13702729
+Delhi,Jaipur,3375,3,1,38,2,21672929
+Kerala,Delhi NCR,3464,5,3,26,7,44589566
+Uttar Pradesh,Varanasi,3266,4,2,15,11,19121300
+Rajasthan,Thiruvananthapuram,2353,5,3,5,5,17241798
+Uttar Pradesh,Madurai,587,5,3,32,9,5988027
+Telangana,Pune,3517,4,1,17,3,30383775
+Delhi,Nagpur,4154,5,1,15,14,23840937
+Rajasthan,Nagpur,1747,3,1,11,8,10764628
+West Bengal,Thiruvananthapuram,907,2,2,19,6,6808878
+Rajasthan,Madurai,4852,5,1,39,4,26615206
+Telangana,Kolkata,2064,3,2,28,12,18535473
+Kerala,Hubli,1525,2,2,29,12,8330834
+Delhi,Jodhpur,1535,2,2,25,9,8641967
+West Bengal,Mysuru,1329,5,2,21,5,10767619
+Telangana,Coimbatore,2971,3,1,32,10,22580536
+Telangana,Howrah,4262,5,2,38,6,24085586
+Maharashtra,Varanasi,4842,4,1,28,14,26583652
+Delhi,Kochi,3477,2,1,21,13,24149701
+Rajasthan,Kanpur,4022,5,2,12,9,23356899
+Karnataka,Udaipur,1775,2,1,8,7,11430004
+Kerala,Nashik,3196,3,3,23,12,21352734
+Karnataka,Thiruvananthapuram,1108,1,1,14,5,7472072
+Rajasthan,Mumbai,1278,5,1,35,2,34501152
+Rajasthan,Lucknow,2763,5,2,12,4,18287993
+Delhi,Bengaluru,1025,2,2,26,2,11428886
+Rajasthan,Pune,2801,3,1,36,3,23836923
+Maharashtra,Lucknow,3662,4,2,6,10,23167622
+West Bengal,Thiruvananthapuram,1516,3,3,7,12,11558672
+Rajasthan,New Delhi,4351,5,3,36,3,81064614
+Karnataka,Bengaluru,2497,4,2,13,4,27443474
+Rajasthan,Nashik,3106,3,1,11,6,20591836
+Maharashtra,New Delhi,1078,1,3,35,12,20580745
+Uttar Pradesh,Lucknow,1272,2,3,39,3,8345099
+Uttar Pradesh,Mumbai,3110,3,1,16,10,79838843
+Telangana,Mumbai,2423,3,2,39,14,62667517
+Kerala,Kolkata,898,1,3,28,1,8083708
+Tamil Nadu,Vadodara,3641,5,1,26,1,22690057
+West Bengal,Surat,524,2,1,0,9,4870507
+Gujarat,Kozhikode,1140,3,3,33,9,8615075
+Telangana,Chennai,2114,4,2,3,5,21521499
+Kerala,Thiruvananthapuram,1406,3,3,23,9,10758714
+Uttar Pradesh,Ahmedabad,424,2,1,20,11,4471941
+Karnataka,Thiruvananthapuram,3546,3,3,32,7,23582506
+Gujarat,Nagpur,3231,1,2,6,9,17604593
+Kerala,Coimbatore,4425,3,1,0,12,33333963
+Kerala,Kolkata,3271,3,2,2,7,28499567
+Telangana,Kochi,2317,4,3,14,9,17874112
+Gujarat,Coimbatore,2715,1,3,30,2,19791120
+Delhi,Durgapur,4890,1,2,15,11,20989553
+Tamil Nadu,Durgapur,3396,3,3,9,11,16247062
+Delhi,Delhi NCR,1909,4,2,28,8,25294600
+Gujarat,New Delhi,1017,3,3,5,7,20547848
+Delhi,Mysuru,3861,3,2,28,6,24892820
+Maharashtra,Pune,1316,2,2,16,5,12088656
+Uttar Pradesh,Howrah,3865,2,1,21,4,20482797
+Maharashtra,Vadodara,4770,4,1,23,7,28668678
+Rajasthan,Lucknow,2260,5,2,16,3,15336223
+Delhi,Madurai,1348,2,3,20,8,8727335
+Rajasthan,Delhi NCR,1657,5,3,10,2,22954848
+Karnataka,Mumbai,3726,1,3,6,1,94100945
+West Bengal,Nashik,415,2,2,38,11,4055420
+Karnataka,Durgapur,2395,2,2,4,2,11185564
+Gujarat,Hyderabad,2101,4,2,20,9,20487027
+Kerala,Ahmedabad,2446,5,2,17,5,20247632
+Uttar Pradesh,New Delhi,1920,2,1,34,11,35903505
+Delhi,Lucknow,3250,2,2,19,8,19556855
+Telangana,Lucknow,4092,4,3,14,3,25106334
+West Bengal,Kochi,3241,4,1,4,7,23462509
+Tamil Nadu,Nagpur,1277,5,3,12,2,9479857
+Tamil Nadu,Coimbatore,3366,1,2,11,8,24561597
+Tamil Nadu,Hyderabad,1083,1,1,20,14,10065567
+Delhi,Nashik,540,3,2,36,7,5148592
+Tamil Nadu,Varanasi,1853,2,1,5,12,10763022
+Maharashtra,Kochi,4878,5,3,6,5,35009996
+West Bengal,Warangal,1312,2,2,25,12,7728817
+Maharashtra,Udaipur,486,5,2,7,11,5854782
+Kerala,Coimbatore,2181,5,1,8,4,18073085
+West Bengal,Kochi,4886,5,1,26,1,34421860
+Maharashtra,Chennai,730,2,2,3,5,8370174
+West Bengal,Surat,538,4,1,20,12,6131180
+Kerala,Ahmedabad,2645,2,2,30,9,20162486
+Rajasthan,Delhi NCR,375,5,1,20,10,7385745
+Delhi,Kochi,1656,3,3,39,4,12708648
+Delhi,Kozhikode,2630,1,1,24,13,15544540
+Tamil Nadu,Kolkata,4986,5,3,38,9,42972836
+Karnataka,Jaipur,2202,3,1,14,12,15178998
+Tamil Nadu,Chennai,4313,4,1,34,2,40627021
+Gujarat,New Delhi,4970,5,2,36,4,92130672
+Maharashtra,Varanasi,2359,3,1,27,9,13855703
+West Bengal,Kozhikode,440,5,1,13,4,5318980
+Karnataka,New Delhi,2089,2,3,3,5,39442587
+Kerala,Chennai,3926,3,1,19,11,37352833
+Gujarat,Thiruvananthapuram,316,2,2,33,8,3243017
+Kerala,New Delhi,4648,2,3,11,1,85245421
+Delhi,Nagpur,764,3,2,32,1,5436894
+Delhi,Jodhpur,4771,1,2,23,9,22754333
+Tamil Nadu,Delhi NCR,2127,3,2,19,9,27564291
+Maharashtra,Nashik,3328,1,2,4,4,21180594
+Karnataka,Ahmedabad,819,5,3,37,13,8929664
+Uttar Pradesh,Thiruvananthapuram,389,5,1,29,2,4700006
+Gujarat,Hubli,3151,3,2,23,13,16253768
+Gujarat,Durgapur,3143,5,3,39,9,15844282
+Tamil Nadu,Kozhikode,2184,4,2,6,14,14714398
+Delhi,Hyderabad,4471,2,1,35,4,39074663
+Tamil Nadu,Kochi,1225,2,3,37,6,9443446
+West Bengal,Kolkata,4034,1,3,15,12,33841372
+Karnataka,Vadodara,1269,5,1,14,1,9714314
+Maharashtra,Durgapur,1394,1,3,22,12,6881613
+Rajasthan,Hyderabad,3495,2,1,11,9,31149571
+Telangana,Howrah,1704,2,3,28,5,10000572
+Telangana,Udaipur,3664,5,3,14,3,23309766
+Tamil Nadu,Nashik,4590,4,1,28,4,29598997
+West Bengal,New Delhi,4282,4,1,20,1,79191251
+Karnataka,New Delhi,4623,5,3,14,14,86560388
+Uttar Pradesh,Hubli,4313,5,3,13,9,22724219
+Telangana,Durgapur,4856,1,1,15,14,20392018
+Karnataka,Hyderabad,3392,5,1,14,8,31881761
+Maharashtra,Pune,4459,4,3,3,4,38316258
+Kerala,Hyderabad,2374,5,3,26,2,23231219
+West Bengal,Udaipur,584,1,3,22,14,4518998
+Delhi,Jaipur,1487,1,1,28,9,9876775
+Karnataka,Kochi,4269,1,3,8,4,28891620
+Maharashtra,Jodhpur,3265,1,2,6,9,15976016
+Uttar Pradesh,Surat,4619,3,1,3,10,32352802
+Rajasthan,Nagpur,1083,5,3,4,3,8471221
+Delhi,Chennai,1249,2,1,4,7,12699269
+Rajasthan,Pune,4239,5,2,10,7,37230066
+Uttar Pradesh,Hyderabad,344,3,1,27,10,4687550
+Maharashtra,Surat,2110,1,3,15,13,15241786
+Telangana,Varanasi,4866,3,2,29,4,26046093
+Rajasthan,Durgapur,2381,4,2,3,2,12055188
+Delhi,Jaipur,3798,4,3,1,11,25771885
+Tamil Nadu,Warangal,1129,5,3,2,9,8490038
+Gujarat,Madurai,2209,5,3,20,4,14269158
+Karnataka,Jaipur,2881,2,1,5,8,18917667
+Telangana,Madurai,991,2,1,17,14,6657429
+Rajasthan,Coimbatore,4319,4,1,4,2,32494615
+Kerala,Bengaluru,1231,1,3,8,8,13635879
+Karnataka,Nashik,3706,3,3,19,11,24536629
+Tamil Nadu,Surat,447,2,1,27,10,4474474
+Uttar Pradesh,Mumbai,1332,2,2,25,5,34807682
+Gujarat,Thiruvananthapuram,1611,1,1,17,7,10655454
+Maharashtra,Lucknow,687,1,2,18,7,4763766
+Tamil Nadu,Kozhikode,3421,5,3,2,12,22383862
+Tamil Nadu,Nagpur,2173,3,3,8,9,13409843
+Uttar Pradesh,Hyderabad,3888,1,1,35,3,33579241
+West Bengal,Kolkata,1215,2,1,30,10,11171249
+Uttar Pradesh,Pune,2178,2,3,16,4,18930912
+West Bengal,Coimbatore,4048,4,1,22,10,30761327
+West Bengal,Nashik,577,1,3,33,4,4311183
+Telangana,Surat,2277,5,3,4,13,18220782
+Telangana,Kozhikode,2159,3,2,14,10,13992749
+Delhi,Durgapur,3336,5,1,2,5,16112176
+Rajasthan,Nagpur,3671,2,3,18,14,20083163
+Rajasthan,Thiruvananthapuram,2482,5,1,27,6,17738354
+Maharashtra,Ahmedabad,4975,2,2,2,3,36278844
+Rajasthan,Mysuru,1470,2,2,37,13,10516731
+Telangana,Udaipur,789,2,1,3,4,5740852
+Delhi,Kanpur,2825,2,1,23,3,15379123
+Delhi,Lucknow,1482,2,3,30,2,9429860
+West Bengal,Varanasi,4779,4,2,10,10,26647215
+Uttar Pradesh,Surat,4558,5,2,36,12,32734064
+Maharashtra,New Delhi,2788,4,2,0,9,52916911
+West Bengal,Bengaluru,2176,4,1,8,1,24030140
+Uttar Pradesh,Jaipur,2762,1,3,16,2,17768215
+Rajasthan,Mysuru,1930,1,1,0,8,12527252
+West Bengal,Thiruvananthapuram,587,1,1,2,7,4736878
+Karnataka,New Delhi,4582,3,1,25,12,84625666
+Rajasthan,Durgapur,2207,1,3,30,1,9530756
+Uttar Pradesh,New Delhi,1461,5,1,25,5,29110379
+Maharashtra,Nashik,429,4,2,22,10,5406690
+Uttar Pradesh,Udaipur,2663,5,2,29,6,17749736
+West Bengal,Surat,443,1,2,9,5,4127446
+West Bengal,Kochi,315,3,3,7,4,4288825
+Tamil Nadu,Jaipur,544,3,1,24,14,5394565
+Maharashtra,Pune,1226,4,3,21,13,12826779
+Kerala,Coimbatore,3478,5,1,14,1,27041369
+Rajasthan,Udaipur,2476,2,2,9,7,15277245
+Delhi,Hyderabad,1186,5,1,19,9,13210029
+Maharashtra,Kolkata,640,1,1,22,6,5785333
+Delhi,Madurai,2351,2,1,0,3,13076297
+Maharashtra,Udaipur,3698,3,3,1,10,23001951
+Maharashtra,Jaipur,4250,4,1,18,14,27826402
+Uttar Pradesh,Udaipur,605,4,1,13,4,5402021
+Maharashtra,Coimbatore,1207,3,1,7,10,10573237
+Tamil Nadu,Bengaluru,2954,1,3,37,5,30570885
+Kerala,Thiruvananthapuram,4092,3,3,11,12,27218837
+West Bengal,New Delhi,4342,1,3,25,12,79314382
+Gujarat,Durgapur,1671,2,1,26,1,7847140
+Delhi,Lucknow,620,3,2,28,5,5095065
+West Bengal,Vadodara,4954,1,2,14,1,28204614
+Gujarat,Hubli,4359,2,2,0,9,21279925
+Kerala,Warangal,1431,3,1,27,7,8294755
+Kerala,Varanasi,2878,4,2,2,3,16891871
+Delhi,Madurai,4342,3,2,17,9,23743257
+Delhi,Delhi NCR,3667,5,2,33,2,46860134
+Kerala,Durgapur,1117,3,1,31,12,6350249
+Gujarat,Surat,311,5,2,28,7,5181457
+Maharashtra,Surat,494,2,2,24,9,4964190
+Rajasthan,Varanasi,2837,3,1,25,6,16034995
+Karnataka,Howrah,3142,2,3,38,10,17238816
+West Bengal,Madurai,2529,2,2,7,5,14027175
+Uttar Pradesh,Madurai,3309,1,3,18,12,18038485
+West Bengal,Vadodara,2377,2,2,21,7,14739552
+Uttar Pradesh,Delhi NCR,4167,2,1,28,14,51380726
+Gujarat,Jodhpur,743,3,3,32,6,5283196
+Uttar Pradesh,Varanasi,597,3,3,37,5,4953961
+Delhi,Nashik,1144,4,3,34,14,9642216
+Rajasthan,Delhi NCR,1315,1,3,2,2,17105259
+Rajasthan,Coimbatore,1684,2,2,18,8,13500338
+Delhi,Mumbai,1697,1,2,9,13,43619358
+Tamil Nadu,Lucknow,853,5,3,26,7,7854148
+Gujarat,Jodhpur,2650,2,2,14,6,13649692
+Tamil Nadu,Kolkata,4816,1,3,10,5,39728799
+Tamil Nadu,Kochi,1569,4,3,25,5,12633079
+West Bengal,Coimbatore,1560,4,1,23,9,13236554
+Kerala,Kanpur,484,2,3,12,1,3897627
+West Bengal,Surat,4863,5,2,31,9,34764938
+Kerala,Ahmedabad,2710,4,3,36,6,21359777
+Karnataka,Durgapur,4731,4,1,3,4,21493122
+Uttar Pradesh,Surat,2509,5,2,12,10,19429251
+Kerala,Jaipur,3972,1,1,8,14,24952671
+Delhi,Warangal,4983,4,1,33,7,24552250
+West Bengal,Kochi,2181,3,3,36,9,16240680
+Gujarat,Ahmedabad,4596,4,1,6,5,34600986
+Uttar Pradesh,Thiruvananthapuram,821,1,1,0,14,6130750
+Karnataka,Surat,2187,1,2,11,5,15349288
+Kerala,Kolkata,2852,2,1,20,8,24049521
+Karnataka,Kolkata,4109,3,3,10,7,35033564
+Gujarat,Nashik,4455,1,3,13,13,28105155
+Tamil Nadu,Bengaluru,4973,5,3,33,13,52987150
+Rajasthan,Hyderabad,4716,3,1,33,8,42006891
+Gujarat,Nagpur,3779,3,2,24,11,21128346
+Telangana,Howrah,1709,5,3,3,12,12286551
+Gujarat,Hubli,1994,4,1,25,10,11357757
+Karnataka,Mysuru,4964,5,3,15,2,32724197
+Delhi,Vadodara,826,5,3,9,9,7845637
+West Bengal,Hyderabad,2960,4,2,1,3,27649438
+Delhi,Durgapur,2472,4,3,34,6,12272276
+Karnataka,Durgapur,579,4,2,18,6,4979090
+West Bengal,Durgapur,3264,4,1,5,2,15443358
+Telangana,Mumbai,4277,4,3,18,12,109800647
+Rajasthan,Mysuru,2969,5,1,7,13,21047374
+Uttar Pradesh,Surat,3193,2,1,13,7,22184996
+Karnataka,Delhi NCR,2051,2,1,9,9,26358230
+Kerala,Nagpur,4281,1,3,2,12,22914526
+Karnataka,Kochi,2661,2,2,37,10,18780593
+Karnataka,New Delhi,4727,2,3,28,11,87003203
+West Bengal,Hyderabad,4431,5,1,14,1,40075032
+Maharashtra,Kolkata,2008,4,2,22,8,18546666
+Gujarat,Warangal,2986,4,1,22,2,15498877
+Maharashtra,Kozhikode,3195,5,2,17,14,20684051
+Telangana,Jodhpur,4835,2,3,18,1,23196328
+Kerala,Howrah,3076,5,2,27,8,18281880
+Rajasthan,Ahmedabad,1419,1,3,25,2,10789734
+Tamil Nadu,Udaipur,3288,4,1,9,6,20670141
+Telangana,Kozhikode,4559,3,2,3,6,27250214
+Tamil Nadu,Udaipur,4543,1,1,1,5,26040812
+Tamil Nadu,Coimbatore,494,1,2,2,8,4651123
+Rajasthan,Nagpur,962,5,3,6,3,8006260
+Delhi,Udaipur,779,2,2,15,13,6234105
+Maharashtra,Chennai,4518,4,2,30,10,43149897
+Karnataka,Chennai,1723,3,3,9,4,17683919
+Uttar Pradesh,Jaipur,3008,1,3,18,7,19222599
+Tamil Nadu,Howrah,3475,3,3,27,7,19696383
+Kerala,Madurai,4114,2,2,16,13,22390786
+Telangana,Pune,2314,2,1,27,12,20111006
+Delhi,Hubli,4089,3,2,18,14,20669251
+Tamil Nadu,Lucknow,2743,4,2,36,8,17363009
+Delhi,Nagpur,1211,2,1,22,2,7276561
+Delhi,Lucknow,3513,3,3,19,11,21842881
+Tamil Nadu,Kanpur,2664,1,2,12,12,14546486
+West Bengal,Kolkata,3929,3,1,12,2,33237320
+Gujarat,Nagpur,3772,3,3,10,4,20988633
+Kerala,Surat,980,5,3,14,13,9972009
+Karnataka,Ahmedabad,4951,2,2,16,10,36314181
+Karnataka,Mysuru,909,4,3,27,13,8146059
+Kerala,Varanasi,2456,4,3,18,9,15261294
+West Bengal,Durgapur,4166,5,1,3,10,19984511
+Karnataka,Mysuru,671,4,1,21,12,6357091
+Delhi,Bengaluru,915,3,3,21,9,11494196
+Rajasthan,Bengaluru,2553,5,1,36,13,28170903
+Telangana,Nagpur,4438,1,3,38,13,23451024
+Maharashtra,Mumbai,1164,2,2,33,4,30486379
+Karnataka,Nashik,1568,2,1,32,9,10727637
+Kerala,Kanpur,1084,2,3,39,14,7247486
+Rajasthan,New Delhi,4871,3,3,32,3,89581795
+Tamil Nadu,Mumbai,4478,1,1,11,12,112875572
+Gujarat,Kolkata,2537,5,1,1,5,23315754
+Kerala,New Delhi,4354,5,2,27,10,81598196
+Delhi,Hyderabad,1235,2,3,9,9,12356493
+Gujarat,Mysuru,4280,1,2,21,6,26819207
+Telangana,Mysuru,2638,1,2,16,3,16615540
+Telangana,New Delhi,625,1,2,25,10,12253533
+West Bengal,Thiruvananthapuram,1834,4,1,2,9,13589136
+Uttar Pradesh,Hubli,3780,4,2,6,6,19836133
+West Bengal,Mumbai,4161,2,1,7,4,105413897
+Rajasthan,Nashik,2285,1,1,19,14,14700653
+Gujarat,Nagpur,4903,1,2,11,4,25425388
+Uttar Pradesh,Pune,3078,5,2,34,8,27674846
+Tamil Nadu,Mysuru,1570,5,3,16,7,12633482
+Delhi,Jodhpur,940,2,2,27,1,5480775
+Gujarat,Hubli,4378,1,3,9,6,21065936
+West Bengal,Pune,4961,2,2,21,8,41165388
+Maharashtra,Warangal,1667,5,2,37,3,10106298
+Uttar Pradesh,Warangal,4342,5,2,32,14,22489043
+Uttar Pradesh,Nashik,2875,4,2,21,9,19850053
+Delhi,Delhi NCR,3903,2,3,36,10,48673908
+Karnataka,Coimbatore,1881,2,3,12,2,14779843
+Telangana,Nagpur,2286,1,2,26,14,12629859
+Telangana,Mysuru,2540,1,2,14,6,16229014
+Maharashtra,Nagpur,4266,4,3,21,12,24133076
+Rajasthan,Warangal,2405,3,1,29,1,12181507
+Rajasthan,Thiruvananthapuram,428,3,1,39,12,4375270
+Tamil Nadu,Hyderabad,4296,3,1,36,11,38443084
+Gujarat,Hyderabad,1151,2,3,33,2,11323062
+Kerala,Pune,4403,2,3,33,13,36865792
+Karnataka,Hyderabad,2376,5,1,34,5,22614367
+West Bengal,Kozhikode,3294,2,1,18,1,19360908
+Kerala,Surat,4044,2,2,7,8,28050673
+Kerala,Kochi,3056,2,3,38,1,21204717
+Uttar Pradesh,Delhi NCR,1944,4,3,32,13,25923582
+Maharashtra,Howrah,4671,2,1,27,9,24671450
+Telangana,Pune,3444,1,1,36,10,28519440
+Tamil Nadu,Mysuru,542,1,3,24,11,4556572
+Rajasthan,Durgapur,4385,5,2,35,3,20367985
+Maharashtra,Jodhpur,470,4,1,16,12,4476881
+Uttar Pradesh,Pune,952,1,3,23,2,8718377
+West Bengal,Chennai,3812,4,3,20,1,36740614
+Tamil Nadu,Thiruvananthapuram,1799,4,2,1,9,13499285
+Uttar Pradesh,Howrah,2399,5,2,30,4,14654547
+Telangana,Delhi NCR,2458,4,1,32,12,31869223
+Telangana,Thiruvananthapuram,2272,2,1,29,1,14530294
+Telangana,Pune,4225,4,1,11,1,35747933
+Maharashtra,Pune,2558,5,3,11,7,23949529
+Maharashtra,Varanasi,4339,5,1,23,2,24305839
+Rajasthan,Hyderabad,2335,5,3,23,7,22966206
+Rajasthan,Lucknow,3571,1,1,10,12,20887234
+West Bengal,Kolkata,1157,2,2,12,7,11054543
+Tamil Nadu,Thiruvananthapuram,4123,1,2,26,10,25999289
+Delhi,Pune,1349,3,3,7,14,13296682
+Delhi,Bengaluru,4290,2,2,9,9,44779664
+Uttar Pradesh,Nagpur,598,4,3,7,13,5824544
+Telangana,Mysuru,1223,5,3,19,7,10714956
+Tamil Nadu,Jodhpur,4532,3,2,7,13,22726682
+Kerala,Warangal,4606,2,3,8,14,22729572
+Maharashtra,Lucknow,3099,1,2,6,1,18115734
+Gujarat,Jodhpur,4362,5,1,13,12,22860198
+Karnataka,Kochi,4345,1,1,27,13,29189554
+West Bengal,Udaipur,2102,2,2,1,8,13545833
+Telangana,Kozhikode,3013,2,2,7,8,18361211
+Telangana,Bengaluru,4806,3,2,12,4,49940834
+Telangana,Jaipur,3153,4,2,20,13,21552405
+Maharashtra,Bengaluru,2957,1,1,27,8,30240002
+Maharashtra,Mumbai,4822,3,3,34,4,122565549
+Karnataka,Durgapur,3646,5,3,22,8,17882760
+Kerala,Hubli,1771,4,1,14,5,10473227
+Tamil Nadu,Jaipur,3249,3,3,1,4,21958994
+Telangana,Hyderabad,1241,1,1,11,6,11368511
+Delhi,Jaipur,2207,2,3,35,2,14560922
+Rajasthan,Surat,1543,5,2,2,12,13331048
+Delhi,Jaipur,4723,1,2,4,2,29129786
+Uttar Pradesh,Surat,1766,4,2,2,2,14057388
+Delhi,Kanpur,4257,4,1,18,9,23760786
+Uttar Pradesh,Kanpur,2266,2,1,1,14,12887261
+Gujarat,Udaipur,675,2,3,36,10,5533121
+Rajasthan,Durgapur,562,5,3,16,3,5315605
+Delhi,Jodhpur,4662,5,3,13,10,24519640
+Gujarat,Jodhpur,3688,2,1,27,4,17646522
+West Bengal,Chennai,3695,2,3,26,10,35102080
+Tamil Nadu,Chennai,2244,4,2,9,12,23088868
+Gujarat,Nashik,2193,2,3,2,8,15230560
+Tamil Nadu,Mysuru,3934,3,2,35,4,25189575
+Delhi,Udaipur,1952,1,1,37,11,11442614
+Kerala,Vadodara,4441,2,2,24,10,25979066
+Gujarat,Vadodara,4192,5,2,21,10,26298061
+Rajasthan,Ahmedabad,899,3,2,38,13,8317180
+Delhi,Warangal,2212,5,1,29,7,12641192
+Telangana,Ahmedabad,1592,3,1,20,5,12713359
+Maharashtra,Thiruvananthapuram,900,2,1,29,9,6761464
+Gujarat,Warangal,680,1,1,27,4,3714135
+Rajasthan,Vadodara,4513,5,3,30,3,27615134
+West Bengal,Jaipur,3937,3,1,25,13,25489255
+Telangana,Lucknow,2463,4,2,21,2,15679364
+West Bengal,Kolkata,4655,2,1,20,1,38446626
+Delhi,Udaipur,1398,1,3,0,11,9126355
+Maharashtra,Nashik,665,2,3,36,6,5367690
+Gujarat,Hyderabad,2870,4,3,12,10,27337717
+Gujarat,Kochi,3719,1,2,20,2,24989386
+Kerala,Jodhpur,2776,4,1,8,8,15015811
+Kerala,Mysuru,1090,2,1,16,6,7736630
+Delhi,Ahmedabad,3869,3,1,20,12,29062243
+Delhi,Madurai,1046,2,2,30,12,6651658
+Maharashtra,Jodhpur,612,2,2,38,5,4063204
+Kerala,Warangal,4933,2,3,21,13,24166441
+Rajasthan,Pune,1220,5,3,11,2,12970943
+Rajasthan,Ahmedabad,1377,4,1,5,7,12319445
+Maharashtra,Lucknow,3129,4,2,15,2,19588914
+Rajasthan,Pune,2681,4,2,25,13,24212380
+Uttar Pradesh,Coimbatore,3918,5,1,4,14,30392265
+Tamil Nadu,Hubli,1097,3,1,8,5,6732111
+Maharashtra,Madurai,4743,2,3,39,2,25028206
+Maharashtra,Durgapur,572,3,3,13,11,4941898
+Karnataka,Kolkata,3310,5,3,29,10,29748070
+Telangana,Kanpur,2073,4,1,25,11,12706426
+Telangana,Durgapur,2847,2,1,28,11,12803078
+Uttar Pradesh,Varanasi,3464,1,3,18,2,18318417
+Kerala,Kozhikode,1246,1,3,7,7,8175957
+Delhi,Varanasi,2965,3,2,22,9,16864681
+Delhi,Ahmedabad,806,4,2,34,5,8057970
+West Bengal,Udaipur,543,1,3,30,7,3992097
+Uttar Pradesh,Delhi NCR,805,3,3,34,4,11517375
+Maharashtra,Durgapur,4817,5,2,31,2,22005077
+Uttar Pradesh,Jodhpur,3458,3,3,4,3,17850228
+Uttar Pradesh,Lucknow,3890,3,2,15,2,23396591
+Uttar Pradesh,Ahmedabad,2172,3,2,16,5,16998383
+Telangana,Mysuru,4093,2,2,31,6,25840313
+Uttar Pradesh,Hubli,1492,3,1,37,7,8490505
+Tamil Nadu,Delhi NCR,4725,3,1,31,3,58120294
+Delhi,New Delhi,1764,2,3,19,4,33223331
+West Bengal,Madurai,690,2,2,1,8,5135057
+Tamil Nadu,Kanpur,4776,5,1,19,4,26541601
+West Bengal,Kozhikode,3677,4,3,17,7,22993146
+Karnataka,Thiruvananthapuram,972,1,3,0,12,7451699
+West Bengal,Coimbatore,2860,1,3,28,6,21323829
+Delhi,Kanpur,1511,3,3,28,7,9621917
+Delhi,Mumbai,1229,5,3,18,1,33788076
+Uttar Pradesh,Coimbatore,1839,3,2,39,3,14597052
+Gujarat,Surat,1212,1,3,5,6,9058412
+Karnataka,Hubli,943,2,2,38,3,5603963
+Maharashtra,Kochi,4822,4,1,7,14,34118854
+Rajasthan,Pune,801,5,3,23,14,9831928
+West Bengal,Madurai,1029,2,1,19,7,6517104
+Gujarat,Nashik,1583,4,2,13,9,12020928
+Uttar Pradesh,Nashik,2418,5,2,4,3,17645302
+Telangana,Ahmedabad,4852,5,1,39,14,36735704
+Maharashtra,Kolkata,4686,1,3,33,1,38140309
+Kerala,Surat,4136,2,3,15,10,28905424
+Gujarat,Hyderabad,1219,5,1,6,13,13341949
+Telangana,Surat,4350,5,1,15,6,31214101
+Karnataka,Durgapur,2639,4,1,6,12,13163967
+Uttar Pradesh,Delhi NCR,1055,1,3,26,1,13682643
+Maharashtra,Howrah,2169,3,3,13,1,12758057
+Maharashtra,Lucknow,4772,1,3,13,14,27745223
+Maharashtra,Madurai,807,3,1,32,8,5987209
+Karnataka,Surat,1736,2,3,32,9,12966767
+West Bengal,New Delhi,2875,2,2,19,2,52934893
+Kerala,Durgapur,3726,5,1,35,9,17791320
+Karnataka,Varanasi,858,2,3,6,5,6029481
+Rajasthan,Jodhpur,3402,5,1,31,13,18254536
+Kerala,Varanasi,4816,1,2,2,8,25479111
+Delhi,Kozhikode,3922,2,2,38,7,22741987
+Uttar Pradesh,Mumbai,4699,1,1,28,7,118243573
+Karnataka,Thiruvananthapuram,4357,1,1,23,4,26848692
+Telangana,Kochi,4015,2,2,21,2,27546498
+Kerala,Kanpur,1601,1,1,5,5,8731015
+Rajasthan,Lucknow,2455,2,2,23,14,15346994
+Delhi,Jodhpur,992,2,2,39,11,6102548
+West Bengal,Chennai,4650,2,3,22,11,43646751
+Telangana,Kolkata,1778,3,1,37,3,15894951
+Kerala,Jodhpur,556,1,1,9,14,3593353
+Uttar Pradesh,Jaipur,2730,4,3,15,9,19128231
+Telangana,Jaipur,741,2,2,10,6,6006104
+Delhi,Coimbatore,2181,1,1,31,1,15797449
+Telangana,Hyderabad,2946,5,3,5,3,28095306
+Tamil Nadu,New Delhi,4120,2,3,23,12,76049248
+Gujarat,Mumbai,4977,2,1,32,4,125426139
+West Bengal,Lucknow,2035,4,3,11,9,13950818
+Delhi,Madurai,4035,3,2,26,11,22259318
+Telangana,Coimbatore,2945,3,3,37,6,22608674
+Gujarat,Durgapur,318,2,2,17,4,2785728
+Gujarat,Nashik,1424,1,2,38,1,9161399
+Telangana,Kolkata,4285,5,1,12,8,37075169
+Uttar Pradesh,Kanpur,2954,5,3,39,14,17805968
+Tamil Nadu,Hubli,2380,1,2,29,11,12019601
+Karnataka,Jaipur,1847,2,2,12,2,12466830
+Tamil Nadu,Vadodara,1161,5,3,33,11,9840328
+Telangana,Surat,454,3,2,35,11,4916391
+West Bengal,Surat,3794,1,3,29,8,25958588
+Karnataka,Madurai,1204,4,1,24,6,8314856
+Delhi,New Delhi,1569,2,2,1,8,30200225
+Tamil Nadu,Chennai,704,1,2,35,6,7048497
+Telangana,Durgapur,1143,5,3,17,5,7557362
+Tamil Nadu,New Delhi,2082,2,3,4,5,39447398
+Karnataka,Udaipur,1864,3,3,18,14,12611322
+Rajasthan,Howrah,1484,2,3,17,14,9218354
+Kerala,Bengaluru,1046,2,2,31,10,11886368
+Tamil Nadu,Thiruvananthapuram,2025,3,1,20,10,13994109
+Delhi,Hubli,3488,3,1,9,11,17794717
+Delhi,Nagpur,570,2,1,36,8,3917426
+Maharashtra,Kolkata,4256,3,1,21,7,36067776
+Tamil Nadu,Howrah,471,1,3,12,8,3647637
+Kerala,Ahmedabad,573,3,2,16,12,6090023
+Uttar Pradesh,Warangal,2606,3,2,8,8,14131412
+Gujarat,Nagpur,1458,2,2,23,7,8765964
+Kerala,Madurai,2006,1,3,13,2,11271355
+Gujarat,Hubli,2071,4,2,7,11,12044397
+Gujarat,Thiruvananthapuram,721,4,3,36,9,6963079
+Rajasthan,Bengaluru,1509,5,2,18,13,18189777
+Maharashtra,Hubli,4975,3,1,27,7,24012358
+Kerala,Hyderabad,1190,3,3,29,12,12445510
+Kerala,Ahmedabad,3567,1,2,6,11,26461186
+Rajasthan,New Delhi,1773,4,1,25,6,34309242
+Tamil Nadu,Hyderabad,3543,5,1,39,9,32695739
+Tamil Nadu,Nashik,4778,1,1,10,13,29941095
+Tamil Nadu,Pune,2481,3,3,13,1,21709291
+West Bengal,Howrah,1749,4,3,20,11,11483805
+Gujarat,Hubli,3396,5,2,7,2,18110831
+West Bengal,Hubli,3556,2,1,2,13,17631515
+Maharashtra,Delhi NCR,3456,4,2,27,1,43461290
+Rajasthan,Coimbatore,1890,5,2,28,10,16543427
+Kerala,Udaipur,4539,1,1,22,12,26090278
+Gujarat,Lucknow,4281,2,2,17,3,25006716
+West Bengal,Udaipur,1735,5,3,34,11,12907934
+West Bengal,Mumbai,523,5,2,12,5,15990186
+Telangana,Nashik,519,3,1,11,1,4831259
+West Bengal,Hyderabad,4574,4,3,4,4,41444149
+Uttar Pradesh,Jodhpur,1954,3,3,38,14,11117136
+Kerala,Hyderabad,4828,2,2,10,13,42917860
+Uttar Pradesh,Hyderabad,564,5,2,10,8,8153868
+Kerala,Pune,1253,3,3,30,6,11937621
+Rajasthan,Hubli,4824,4,2,30,13,24368800
+Kerala,Lucknow,4033,2,1,12,1,23486709
+Uttar Pradesh,Mysuru,3074,1,2,13,12,19806543
+Kerala,Bengaluru,3424,3,2,24,1,35869374
+Rajasthan,Nashik,779,2,3,32,3,6209242
+Rajasthan,Ahmedabad,3814,1,2,32,14,27885655
+Maharashtra,Nagpur,1653,3,2,14,10,10640387
+Kerala,Thiruvananthapuram,3622,2,2,15,8,23559275
+Telangana,Delhi NCR,4178,2,1,37,11,51556894
+Tamil Nadu,Madurai,1189,3,2,5,11,8317682
+Delhi,Madurai,4154,2,1,24,14,22347542
+Rajasthan,Jaipur,1224,5,1,14,8,10317614
+Karnataka,Thiruvananthapuram,2470,3,1,3,13,17038797
+Tamil Nadu,Mysuru,2202,2,1,3,3,14638489
+Gujarat,Udaipur,2695,1,3,29,7,15875930
+Kerala,Udaipur,328,1,1,33,12,2588921
+Uttar Pradesh,Mumbai,334,5,2,26,3,11031729
+Delhi,Nashik,3889,3,1,30,4,24785843
+Karnataka,Jaipur,2970,2,2,31,9,19301294
+Tamil Nadu,Thiruvananthapuram,3665,2,1,38,13,23241458
+Kerala,Coimbatore,888,1,3,8,4,7562478
+Maharashtra,Nagpur,3518,5,1,7,3,20499314
+Gujarat,Hyderabad,3438,1,1,13,5,29883878
+Delhi,Kanpur,1203,1,3,32,7,7145741
+Telangana,Durgapur,4386,5,1,22,5,20243421
+Maharashtra,Udaipur,2469,3,2,20,4,15510843
+Karnataka,Udaipur,639,2,1,11,8,4894852
+Delhi,Chennai,4570,3,1,1,4,42838383
+Maharashtra,Jaipur,2014,4,1,12,2,14199973
+Gujarat,Madurai,4992,4,3,3,10,28135033
+Telangana,Kolkata,4846,4,1,19,13,41092633
+Maharashtra,Jaipur,856,5,1,13,14,8068244
+West Bengal,Chennai,3387,1,2,29,6,31584321
+Telangana,Warangal,3566,3,1,28,2,17557091
+Karnataka,Hyderabad,3867,2,1,7,3,34168684
+Gujarat,New Delhi,2356,4,1,11,1,44693741
+Kerala,Delhi NCR,4199,3,1,37,5,51944173
+Uttar Pradesh,Lucknow,1316,4,2,25,9,9813778
+Uttar Pradesh,Pune,2362,4,2,1,2,21394156
+Uttar Pradesh,Udaipur,1138,2,3,39,12,7784115
+Delhi,Durgapur,1937,5,1,13,7,10543379
+Karnataka,Nashik,4621,1,3,5,5,29059553
+Gujarat,Warangal,3796,5,3,39,2,19731979
+Telangana,Chennai,2113,3,1,30,8,20788713
+Delhi,Nagpur,3779,5,2,16,11,22004377
+Karnataka,Kanpur,1751,3,2,24,13,10967858

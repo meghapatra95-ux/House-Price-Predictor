@@ -1,0 +1,323 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block content %}
+<style>
+    .about-header {
+        text-align: center;
+        padding: 60px 20px;
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        color: white;
+        border-radius: 15px;
+        margin-bottom: 60px;
+    }
+    
+    .about-header h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+    
+    .about-header p {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        opacity: 0.9;
+    }
+    
+    .mission-vision {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin: 60px 0;
+    }
+    
+    .mission-card, .vision-card {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+    
+    .mission-card h2, .vision-card h2 {
+        color: #ee5a24;
+        margin-bottom: 20px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .mission-card p, .vision-card p {
+        color: #555;
+        line-height: 1.8;
+        font-size: 1.1rem;
+    }
+    
+    .team-section {
+        margin: 80px 0;
+    }
+    
+    .team-section h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        color: #2c3e50;
+    }
+    
+    .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+    
+    .team-member {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s;
+    }
+    
+    .team-member:hover {
+        transform: translateY(-10px);
+    }
+    
+    .member-image {
+        height: 200px;
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 4rem;
+    }
+    
+    .member-info {
+        padding: 25px;
+        text-align: center;
+    }
+    
+    .member-info h3 {
+        color: #2c3e50;
+        margin-bottom: 5px;
+    }
+    
+    .member-info .role {
+        color: #ee5a24;
+        font-weight: 600;
+        margin-bottom: 15px;
+    }
+    
+    .member-info p {
+        color: #666;
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+    
+    .values {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin: 60px 0;
+    }
+    
+    .value-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        text-align: center;
+    }
+    
+    .value-icon {
+        font-size: 2.5rem;
+        color: #ee5a24;
+        margin-bottom: 20px;
+    }
+    
+    .value-card h3 {
+        color: #2c3e50;
+        margin-bottom: 15px;
+    }
+    
+    .value-card p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .timeline {
+        position: relative;
+        max-width: 800px;
+        margin: 80px auto;
+        padding-left: 40px;
+    }
+    
+    .timeline::before {
+        content: '';
+        position: absolute;
+        left: 20px;
+        top: 0;
+        bottom: 0;
+        width: 4px;
+        background: #ee5a24;
+    }
+    
+    .timeline-item {
+        position: relative;
+        margin-bottom: 40px;
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .timeline-item::before {
+        content: '';
+        position: absolute;
+        left: -44px;
+        top: 30px;
+        width: 20px;
+        height: 20px;
+        background: white;
+        border: 4px solid #ee5a24;
+        border-radius: 50%;
+    }
+    
+    .timeline-year {
+        color: #ee5a24;
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin-bottom: 10px;
+    }
+    
+    .timeline-content h3 {
+        color: #2c3e50;
+        margin-bottom: 10px;
+    }
+    
+    .timeline-content p {
+        color: #666;
+        line-height: 1.6;
+    }
+</style>
+
+<div class="about-header">
+    <h1>About Us</h1>
+    <p>Revolutionizing real estate price prediction with cutting-edge AI technology</p>
+</div>
+
+<div class="mission-vision">
+    <div class="mission-card">
+        <h2><i class="fas fa-bullseye"></i> Our Mission</h2>
+        <p>To democratize access to accurate real estate price information across India, empowering homeowners, buyers, and investors with data-driven insights for making informed property decisions.</p>
+    </div>
+    
+    <div class="vision-card">
+        <h2><i class="fas fa-eye"></i> Our Vision</h2>
+        <p>To become India's most trusted platform for property price intelligence, leveraging artificial intelligence to bring transparency and efficiency to the real estate market.</p>
+    </div>
+</div>
+
+<div class="values">
+    <div class="value-card">
+        <div class="value-icon">
+            <i class="fas fa-shield-alt"></i>
+        </div>
+        <h3>Accuracy</h3>
+        <p>Our AI models are trained on millions of data points to ensure highly accurate predictions.</p>
+    </div>
+    
+    <div class="value-card">
+        <div class="value-icon">
+            <i class="fas fa-transparency"></i>
+        </div>
+        <h3>Transparency</h3>
+        <p>Clear breakdown of how prices are calculated, with no hidden factors or biases.</p>
+    </div>
+    
+    <div class="value-card">
+        <div class="value-icon">
+            <i class="fas fa-users"></i>
+        </div>
+        <h3>User-Centric</h3>
+        <p>Designed with users in mind - simple, intuitive, and accessible to everyone.</p>
+    </div>
+</div>
+
+<div class="team-section">
+    <h2>Meet Our Team</h2>
+    <div class="team-grid">
+        <div class="team-member">
+            <div class="member-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="member-info">
+                <h3>Dr. Rajesh Kumar</h3>
+                <div class="role">Chief Data Scientist</div>
+                <p>PhD in Machine Learning with 10+ years experience in real estate analytics.</p>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="member-info">
+                <h3>Priya Sharma</h3>
+                <div class="role">Product Manager</div>
+                <p>Real estate expert with deep understanding of Indian property markets.</p>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="member-info">
+                <h3>Amit Patel</h3>
+                <div class="role">Lead Developer</div>
+                <p>Full-stack developer specializing in AI integration and web applications.</p>
+            </div>
+        </div>
+        
+        <div class="team-member">
+            <div class="member-image">
+                <i class="fas fa-user-tie"></i>
+            </div>
+            <div class="member-info">
+                <h3>Neha Singh</h3>
+                <div class="role">UX Designer</div>
+                <p>Creating intuitive interfaces that make complex data easy to understand.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="timeline">
+    <h2 style="text-align: center; margin-bottom: 40px; color: #2c3e50;">Our Journey</h2>
+    
+    <div class="timeline-item">
+        <div class="timeline-year">2022</div>
+        <div class="timeline-content">
+            <h3>Project Inception</h3>
+            <p>Started with research on Indian real estate market patterns and data collection.</p>
+        </div>
+    </div>
+    
+    <div class="timeline-item">
+        <div class="timeline-year">2023</div>
+        <div class="timeline-content">
+            <h3>AI Model Development</h3>
+            <p>Developed and trained our proprietary machine learning algorithm on historical property data.</p>
+        </div>
+    </div>
+    
+    <div class="timeline-item">
+        <div class="timeline-year">2024</div>
+        <div class="timeline-content">
+            <h3>Platform Launch</h3>
+            <p>Successfully launched the Indian House Price Predictor platform with pan-India coverage.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

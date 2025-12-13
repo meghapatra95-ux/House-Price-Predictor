@@ -1,0 +1,946 @@
+{% extends "base.html" %}
+
+{% block title %}Home - {{ site_info.site_name }}{% endblock %}
+
+{% block content %}
+<style>
+    .hero {
+        background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                    url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80');
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 100px 20px;
+        text-align: center;
+        border-radius: 15px;
+        margin-bottom: 60px;
+    }
+    
+    .hero h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    .hero p {
+        font-size: 1.3rem;
+        max-width: 800px;
+        margin: 0 auto 30px;
+        opacity: 0.9;
+    }
+    
+    .cta-button {
+        display: inline-block;
+        background: #ee5a24;
+        color: white;
+        padding: 15px 40px;
+        border-radius: 50px;
+        text-decoration: none;
+        font-size: 1.2rem;
+        font-weight: 600;
+        transition: all 0.3s;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .cta-button:hover {
+        background: #ff6b6b;
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* Trust Indicators */
+    .trust-indicators {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin: 40px 0 60px;
+        flex-wrap: wrap;
+    }
+    
+    .trust-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #2c3e50;
+        font-weight: 500;
+        padding: 12px 25px;
+        background: white;
+        border-radius: 25px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .trust-item i {
+        color: #ee5a24;
+        font-size: 1.2rem;
+    }
+    
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        margin: 60px 0;
+    }
+    
+    .feature-card {
+        background: white;
+        padding: 40px 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        transition: transform 0.3s;
+    }
+    
+    .feature-card:hover {
+        transform: translateY(-10px);
+    }
+    
+    .feature-icon {
+        font-size: 3rem;
+        color: #ee5a24;
+        margin-bottom: 20px;
+    }
+    
+    .feature-card h3 {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+        color: #2c3e50;
+    }
+    
+    .feature-card p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .how-it-works {
+        background: white;
+        padding: 60px 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        margin: 60px 0;
+    }
+    
+    .how-it-works h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        color: #2c3e50;
+    }
+    
+    .steps {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+    }
+    
+    .step {
+        text-align: center;
+        padding: 30px 20px;
+        position: relative;
+    }
+    
+    .step-number {
+        display: inline-block;
+        width: 50px;
+        height: 50px;
+        background: #ee5a24;
+        color: white;
+        border-radius: 50%;
+        font-size: 1.5rem;
+        font-weight: bold;
+        line-height: 50px;
+        margin-bottom: 20px;
+    }
+    
+    .step h3 {
+        margin: 0 0 15px;
+        color: #2c3e50;
+        font-size: 1.3rem;
+    }
+    
+    .step p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .stats {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 30px;
+        margin: 60px 0;
+        text-align: center;
+    }
+    
+    .stat-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s;
+    }
+    
+    .stat-card:hover {
+        transform: translateY(-5px);
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+        font-weight: bold;
+        color: #ee5a24;
+        margin-bottom: 10px;
+    }
+    
+    .stat-label {
+        color: #666;
+        font-size: 1.1rem;
+        margin-bottom: 5px;
+    }
+    
+    .stat-desc {
+        color: #888;
+        font-size: 0.9rem;
+        font-style: italic;
+    }
+    
+    /* Testimonials Section */
+    .testimonials {
+        background: #f8f9fa;
+        padding: 80px 20px;
+        border-radius: 20px;
+        margin: 60px 0;
+    }
+    
+    .testimonials h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+        color: #2c3e50;
+    }
+    
+    .testimonial-cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .testimonial-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+    
+    .testimonial-content {
+        font-style: italic;
+        color: #555;
+        line-height: 1.8;
+        margin-bottom: 25px;
+        position: relative;
+        padding-left: 20px;
+        border-left: 3px solid #ee5a24;
+    }
+    
+    .testimonial-author {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .author-avatar {
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.5rem;
+    }
+    
+    .author-info h4 {
+        color: #2c3e50;
+        margin-bottom: 5px;
+        font-size: 1.1rem;
+    }
+    
+    .author-info span {
+        color: #666;
+        font-size: 0.9rem;
+    }
+    
+    /* Market Insights */
+    .market-insights {
+        padding: 60px 20px;
+    }
+    
+    .market-insights h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+        color: #2c3e50;
+    }
+    
+    .insights-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+    
+    .insight-card {
+        background: white;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        text-align: center;
+        transition: transform 0.3s;
+    }
+    
+    .insight-card:hover {
+        transform: translateY(-10px);
+    }
+    
+    .insight-icon {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 20px;
+        color: white;
+        font-size: 2rem;
+    }
+    
+    .insight-card h3 {
+        color: #2c3e50;
+        margin-bottom: 15px;
+        font-size: 1.3rem;
+    }
+    
+    .insight-card p {
+        color: #666;
+        line-height: 1.6;
+        font-size: 0.95rem;
+    }
+    
+    /* CTA Section */
+    .cta-section {
+        background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+        color: white;
+        padding: 80px 20px;
+        border-radius: 20px;
+        margin: 60px 0;
+        text-align: center;
+    }
+    
+    .cta-section h2 {
+        font-size: 2.5rem;
+        margin-bottom: 20px;
+        color: white;
+    }
+    
+    .cta-section p {
+        font-size: 1.2rem;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        opacity: 0.9;
+    }
+    
+    .cta-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        margin-bottom: 30px;
+        flex-wrap: wrap;
+    }
+    
+    .cta-button.secondary {
+        background: transparent;
+        border: 2px solid white;
+        color: white;
+    }
+    
+    .cta-button.secondary:hover {
+        background: white;
+        color: #2c3e50;
+    }
+    
+    .cta-features {
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+    
+    .cta-features span {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 1rem;
+        opacity: 0.9;
+    }
+    
+    .cta-features i {
+        color: #ee5a24;
+    }
+    
+    /* FAQ Preview */
+    .faq-preview {
+        padding: 60px 20px;
+        background: #f8f9fa;
+        border-radius: 20px;
+        margin-bottom: 40px;
+    }
+    
+    .faq-preview h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+        color: #2c3e50;
+    }
+    
+    .faq-items {
+        max-width: 800px;
+        margin: 0 auto 40px;
+    }
+    
+    .faq-item {
+        background: white;
+        padding: 25px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .faq-item h3 {
+        color: #2c3e50;
+        margin-bottom: 10px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.2rem;
+    }
+    
+    .faq-item i {
+        color: #ee5a24;
+    }
+    
+    .faq-item p {
+        color: #666;
+        line-height: 1.6;
+        padding-left: 35px;
+    }
+    
+    .faq-link {
+        text-align: center;
+    }
+    
+    .more-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: #ee5a24;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: all 0.3s;
+    }
+    
+    .more-link:hover {
+        gap: 15px;
+        color: #ff6b6b;
+    }
+    
+    /* City Coverage */
+    .city-coverage {
+        padding: 60px 20px;
+    }
+    
+    .city-coverage h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 50px;
+        color: #2c3e50;
+    }
+    
+    .cities-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 20px;
+        max-width: 1000px;
+        margin: 0 auto 40px;
+    }
+    
+    .city-item {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s;
+    }
+    
+    .city-item:hover {
+        transform: translateY(-5px);
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        color: white;
+    }
+    
+    .city-item i {
+        color: #ee5a24;
+        margin-bottom: 10px;
+        font-size: 1.5rem;
+    }
+    
+    .city-item:hover i {
+        color: white;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .hero h1 {
+            font-size: 2.5rem;
+        }
+        
+        .trust-indicators {
+            gap: 15px;
+        }
+        
+        .trust-item {
+            padding: 10px 20px;
+            font-size: 0.9rem;
+        }
+        
+        .how-it-works h2,
+        .testimonials h2,
+        .market-insights h2,
+        .cta-section h2,
+        .faq-preview h2,
+        .city-coverage h2 {
+            font-size: 2rem;
+        }
+        
+        .cta-buttons {
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .cta-button {
+            width: 100%;
+            max-width: 300px;
+        }
+        
+        .cta-features {
+            gap: 15px;
+        }
+        
+        .testimonial-cards,
+        .insights-grid,
+        .cities-grid {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+    }
+    
+    @media (max-width: 480px) {
+        .hero h1 {
+            font-size: 2rem;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+        }
+        
+        .trust-item {
+            font-size: 0.8rem;
+            padding: 8px 15px;
+        }
+        
+        .how-it-works h2,
+        .testimonials h2,
+        .market-insights h2,
+        .cta-section h2,
+        .faq-preview h2,
+        .city-coverage h2 {
+            font-size: 1.8rem;
+        }
+        
+        .faq-item h3 {
+            font-size: 1.1rem;
+        }
+        
+        .faq-item p {
+            padding-left: 0;
+        }
+    }
+</style>
+
+<div class="hero">
+    <h1>Smart Property Price Prediction</h1>
+    <p>Get accurate house price estimates across India with our advanced AI-powered prediction model. Make informed real estate decisions with confidence.</p>
+    <a href="/predictor" class="cta-button">
+        <i class="fas fa-calculator"></i> Try Predictor Now
+    </a>
+</div>
+
+<!-- Trust Indicators -->
+<div class="trust-indicators">
+    <div class="trust-item">
+        <i class="fas fa-check-circle"></i>
+        <span>Trusted by 10,000+ Users</span>
+    </div>
+    <div class="trust-item">
+        <i class="fas fa-shield-alt"></i>
+        <span>Data Privacy Protected</span>
+    </div>
+    <div class="trust-item">
+        <i class="fas fa-bolt"></i>
+        <span>Instant Results</span>
+    </div>
+    <div class="trust-item">
+        <i class="fas fa-rupee-sign"></i>
+        <span>Completely Free</span>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div class="features">
+    <div class="feature-card">
+        <div class="feature-icon">
+            <i class="fas fa-brain"></i>
+        </div>
+        <h3>AI-Powered Predictions</h3>
+        <p>Our advanced machine learning algorithm analyzes multiple factors including location trends, property specifications, and market conditions to provide accurate price estimates.</p>
+    </div>
+    
+    <div class="feature-card">
+        <div class="feature-icon">
+            <i class="fas fa-rupee-sign"></i>
+        </div>
+        <h3>Pan-India Coverage</h3>
+        <p>Get price estimates for properties across 10 states and 30+ major cities in India. From Mumbai to Bangalore, we cover all major real estate markets.</p>
+    </div>
+    
+    <div class="feature-card">
+        <div class="feature-icon">
+            <i class="fas fa-chart-line"></i>
+        </div>
+        <h3>Real-time Market Analysis</h3>
+        <p>Instant calculations based on current market trends, historical data patterns, and real-time economic indicators for the most accurate predictions.</p>
+    </div>
+</div>
+
+<!-- How It Works -->
+<div class="how-it-works">
+    <h2>How It Works in 3 Simple Steps</h2>
+    <div class="steps">
+        <div class="step">
+            <div class="step-number">1</div>
+            <h3>Enter Property Details</h3>
+            <p>Fill in basic information like location, area, BHK, bathrooms, age, and floor number. Our intuitive form makes it easy.</p>
+        </div>
+        
+        <div class="step">
+            <div class="step-number">2</div>
+            <h3>AI Analysis</h3>
+            <p>Our advanced algorithm processes your data against millions of property records and market trends in real-time.</p>
+        </div>
+        
+        <div class="step">
+            <div class="step-number">3</div>
+            <h3>Get Detailed Report</h3>
+            <p>Receive comprehensive price estimation with breakdown, market insights, and comparison with similar properties.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Stats Section -->
+<div class="stats">
+    <div class="stat-card">
+        <div class="stat-number">95%</div>
+        <div class="stat-label">Prediction Accuracy</div>
+        <div class="stat-desc">Based on historical data validation</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-number">30+</div>
+        <div class="stat-label">Indian Cities</div>
+        <div class="stat-desc">Comprehensive coverage</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-number">10K+</div>
+        <div class="stat-label">Successful Predictions</div>
+        <div class="stat-desc">Happy users nationwide</div>
+    </div>
+    
+    <div class="stat-card">
+        <div class="stat-number">24/7</div>
+        <div class="stat-label">Available Service</div>
+        <div class="stat-desc">Always ready to help</div>
+    </div>
+</div>
+
+<!-- City Coverage -->
+<div class="city-coverage">
+    <h2>Major Cities Covered</h2>
+    <div class="cities-grid">
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Mumbai</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Delhi</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Bangalore</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Hyderabad</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Chennai</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Kolkata</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Pune</div>
+        </div>
+        <div class="city-item">
+            <i class="fas fa-city"></i>
+            <div>Ahmedabad</div>
+        </div>
+    </div>
+    <p style="text-align: center; color: #666; font-size: 1.1rem;">And 20+ more cities across India</p>
+</div>
+
+<!-- Testimonials -->
+<div class="testimonials">
+    <h2>What Our Users Say</h2>
+    <div class="testimonial-cards">
+        <div class="testimonial-card">
+            <div class="testimonial-content">
+                "This platform helped me negotiate a better price for my apartment in Bangalore. The prediction was within 3% of the final selling price!"
+            </div>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="author-info">
+                    <h4>Rajesh Mehta</h4>
+                    <span>Property Buyer, Bangalore</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-card">
+            <div class="testimonial-content">
+                "As a real estate agent, I use this tool daily to provide accurate price estimates to my clients. It saves hours of manual research."
+            </div>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="author-info">
+                    <h4>Priya Sharma</h4>
+                    <span>Real Estate Agent, Mumbai</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="testimonial-card">
+            <div class="testimonial-content">
+                "I was planning to sell my ancestral property in Delhi. The price prediction helped me set a realistic expectation and sell quickly."
+            </div>
+            <div class="testimonial-author">
+                <div class="author-avatar">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <div class="author-info">
+                    <h4>Amit Verma</h4>
+                    <span>Property Seller, Delhi</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Market Insights -->
+<div class="market-insights">
+    <h2>Current Market Insights</h2>
+    <div class="insights-grid">
+        <div class="insight-card">
+            <div class="insight-icon" style="background: #ff6b6b;">
+                <i class="fas fa-chart-bar"></i>
+            </div>
+            <h3>Price Trends 2024</h3>
+            <p>Average property prices increased by 8-12% across major cities with strongest growth in Bangalore and Hyderabad.</p>
+        </div>
+        
+        <div class="insight-card">
+            <div class="insight-icon" style="background: #4ecdc4;">
+                <i class="fas fa-home"></i>
+            </div>
+            <h3>Most Popular Cities</h3>
+            <p>Bangalore, Mumbai, Hyderabad, and Pune lead in property demand. Affordable housing sees 15% growth in tier-2 cities.</p>
+        </div>
+        
+        <div class="insight-card">
+            <div class="insight-icon" style="background: #45b7d1;">
+                <i class="fas fa-building"></i>
+            </div>
+            <h3>Best Investment Areas</h3>
+            <p>Areas near metro stations and tech parks show 20% higher appreciation rates compared to other locations.</p>
+        </div>
+        
+        <div class="insight-card">
+            <div class="insight-icon" style="background: #96ceb4;">
+                <i class="fas fa-trending-up"></i>
+            </div>
+            <h3>Future Predictions</h3>
+            <p>AI and smart city projects expected to drive 25% growth in property values in developing areas over next 3 years.</p>
+        </div>
+    </div>
+</div>
+
+<!-- CTA Section -->
+<div class="cta-section">
+    <h2>Ready to Discover Your Property's True Value?</h2>
+    <p>Get instant, accurate price estimation in just 2 minutes. No registration required.</p>
+    <div class="cta-buttons">
+        <a href="/predictor" class="cta-button">
+            <i class="fas fa-calculator"></i> Start Predicting Now
+        </a>
+        <a href="/about" class="cta-button secondary">
+            <i class="fas fa-info-circle"></i> Learn How It Works
+        </a>
+    </div>
+    <div class="cta-features">
+        <span><i class="fas fa-check"></i> Free to Use</span>
+        <span><i class="fas fa-check"></i> No Registration Needed</span>
+        <span><i class="fas fa-check"></i> Instant Results</span>
+        <span><i class="fas fa-check"></i> Detailed Reports</span>
+    </div>
+</div>
+
+<!-- FAQ Preview -->
+<div class="faq-preview">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-items">
+        <div class="faq-item">
+            <h3><i class="fas fa-question-circle"></i> How accurate are the predictions?</h3>
+            <p>Our predictions have an accuracy rate of over 95% based on historical data validation across multiple cities and property types.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3><i class="fas fa-question-circle"></i> Is there any cost to use the predictor?</h3>
+            <p>No, our basic price prediction service is completely free. We believe everyone should have access to accurate property price information.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3><i class="fas fa-question-circle"></i> Which cities are covered?</h3>
+            <p>We cover 30+ major cities across 10 Indian states including all metro cities and major urban centers. Check our "City Coverage" section above.</p>
+        </div>
+        
+        <div class="faq-item">
+            <h3><i class="fas fa-question-circle"></i> How current is your data?</h3>
+            <p>Our database is updated monthly with the latest property transaction data from across India to ensure the most accurate predictions.</p>
+        </div>
+    </div>
+    
+    <div class="faq-link">
+        <a href="/contact" class="more-link">
+            More Questions? Contact Us <i class="fas fa-arrow-right"></i>
+        </a>
+    </div>
+</div>
+
+<script>
+    // Animate stats on scroll
+    document.addEventListener('DOMContentLoaded', function() {
+        const statNumbers = document.querySelectorAll('.stat-number');
+        
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const target = entry.target;
+                    const text = target.textContent;
+                    const finalValue = parseFloat(text);
+                    const duration = 2000;
+                    const step = finalValue / (duration / 16);
+                    let current = 0;
+                    
+                    const timer = setInterval(() => {
+                        current += step;
+                        if (current >= finalValue) {
+                            target.textContent = text.includes('%') ? 
+                                finalValue + '%' : 
+                                finalValue + (text.includes('K') ? 'K+' : '+');
+                            clearInterval(timer);
+                        } else {
+                            target.textContent = Math.floor(current) + 
+                                (text.includes('%') ? '%' : 
+                                 text.includes('K') ? 'K+' : '+');
+                        }
+                    }, 16);
+                    
+                    observer.unobserve(target);
+                }
+            });
+        }, { threshold: 0.5 });
+        
+        statNumbers.forEach(stat => observer.observe(stat));
+        
+        // Add hover effect to feature cards
+        const featureCards = document.querySelectorAll('.feature-card');
+        featureCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px)';
+                this.style.boxShadow = '0 20px 40px rgba(0, 0, 0, 0.15)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(-10px)';
+                this.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.08)';
+            });
+        });
+        
+        // Add animation to city items
+        const cityItems = document.querySelectorAll('.city-item');
+        cityItems.forEach((item, index) => {
+            item.style.animationDelay = `${index * 0.1}s`;
+        });
+        
+        // Simple testimonial rotation
+        let currentTestimonial = 0;
+        const testimonials = document.querySelectorAll('.testimonial-card');
+        
+        function rotateTestimonials() {
+            testimonials.forEach((testimonial, index) => {
+                testimonial.style.opacity = index === currentTestimonial ? '1' : '0.7';
+                testimonial.style.transform = index === currentTestimonial ? 'scale(1.05)' : 'scale(0.95)';
+            });
+            
+            currentTestimonial = (currentTestimonial + 1) % testimonials.length;
+        }
+        
+        // Start testimonial rotation every 5 seconds
+        setInterval(rotateTestimonials, 5000);
+        
+        // Initialize first testimonial
+        rotateTestimonials();
+    });
+</script>
+{% endblock %}

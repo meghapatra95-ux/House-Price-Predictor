@@ -1,0 +1,127 @@
+{
+  "states": [
+    "Maharashtra",
+    "Delhi",
+    "Karnataka",
+    "Tamil Nadu",
+    "Telangana",
+    "West Bengal",
+    "Gujarat",
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Kerala"
+  ],
+  "cities_by_state": {
+    "Maharashtra": [
+      "Mumbai",
+      "Pune",
+      "Nagpur",
+      "Nashik"
+    ],
+    "Delhi": [
+      "New Delhi",
+      "Delhi NCR"
+    ],
+    "Karnataka": [
+      "Bengaluru",
+      "Mysuru",
+      "Hubli"
+    ],
+    "Tamil Nadu": [
+      "Chennai",
+      "Coimbatore",
+      "Madurai"
+    ],
+    "Telangana": [
+      "Hyderabad",
+      "Warangal"
+    ],
+    "West Bengal": [
+      "Kolkata",
+      "Howrah",
+      "Durgapur"
+    ],
+    "Gujarat": [
+      "Ahmedabad",
+      "Surat",
+      "Vadodara"
+    ],
+    "Rajasthan": [
+      "Jaipur",
+      "Udaipur",
+      "Jodhpur"
+    ],
+    "Uttar Pradesh": [
+      "Lucknow",
+      "Kanpur",
+      "Varanasi"
+    ],
+    "Kerala": [
+      "Kochi",
+      "Thiruvananthapuram",
+      "Kozhikode"
+    ]
+  },
+  "all_cities": [
+    "Mumbai",
+    "Pune",
+    "Nagpur",
+    "Nashik",
+    "New Delhi",
+    "Delhi NCR",
+    "Bengaluru",
+    "Mysuru",
+    "Hubli",
+    "Chennai",
+    "Coimbatore",
+    "Madurai",
+    "Hyderabad",
+    "Warangal",
+    "Kolkata",
+    "Howrah",
+    "Durgapur",
+    "Ahmedabad",
+    "Surat",
+    "Vadodara",
+    "Jaipur",
+    "Udaipur",
+    "Jodhpur",
+    "Lucknow",
+    "Kanpur",
+    "Varanasi",
+    "Kochi",
+    "Thiruvananthapuram",
+    "Kozhikode"
+  ],
+  "base_prices": {
+    "Mumbai": 25000,
+    "Pune": 8000,
+    "Nagpur": 5000,
+    "Nashik": 6000,
+    "New Delhi": 18000,
+    "Delhi NCR": 12000,
+    "Bengaluru": 10000,
+    "Mysuru": 6000,
+    "Hubli": 4500,
+    "Chennai": 9000,
+    "Coimbatore": 7000,
+    "Madurai": 5000,
+    "Hyderabad": 8500,
+    "Warangal": 4500,
+    "Kolkata": 8000,
+    "Howrah": 5000,
+    "Durgapur": 4000,
+    "Ahmedabad": 7000,
+    "Surat": 6500,
+    "Vadodara": 5500,
+    "Jaipur": 6000,
+    "Udaipur": 5500,
+    "Jodhpur": 4500,
+    "Lucknow": 5500,
+    "Kanpur": 5000,
+    "Varanasi": 5000,
+    "Kochi": 6500,
+    "Thiruvananthapuram": 6000,
+    "Kozhikode": 5500
+  }
+}

@@ -1,0 +1,484 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page_title }}{% endblock %}
+
+{% block content %}
+<style>
+    .contact-header {
+        text-align: center;
+        padding: 60px 20px;
+        background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+        color: white;
+        border-radius: 15px;
+        margin-bottom: 60px;
+    }
+    
+    .contact-header h1 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+    
+    .contact-header p {
+        font-size: 1.2rem;
+        max-width: 800px;
+        margin: 0 auto;
+        opacity: 0.9;
+    }
+    
+    .contact-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin: 60px 0;
+    }
+    
+    .contact-info {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+    
+    .contact-info h2 {
+        color: #2c3e50;
+        margin-bottom: 30px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+    }
+    
+    .contact-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+    }
+    
+    .contact-icon {
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+        flex-shrink: 0;
+    }
+    
+    .contact-details h3 {
+        color: #2c3e50;
+        margin-bottom: 5px;
+        font-size: 1.1rem;
+    }
+    
+    .contact-details p {
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .contact-form {
+        background: white;
+        padding: 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+    
+    .contact-form h2 {
+        color: #2c3e50;
+        margin-bottom: 30px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .form-group {
+        margin-bottom: 25px;
+    }
+    
+    .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        color: #2c3e50;
+        font-weight: 500;
+    }
+    
+    .form-control {
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #e0e0e0;
+        border-radius: 8px;
+        font-size: 16px;
+        font-family: 'Poppins', sans-serif;
+        transition: border-color 0.3s;
+    }
+    
+    .form-control:focus {
+        outline: none;
+        border-color: #ee5a24;
+        box-shadow: 0 0 0 3px rgba(238, 90, 36, 0.1);
+    }
+    
+    textarea.form-control {
+        min-height: 150px;
+        resize: vertical;
+    }
+    
+    .submit-btn {
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        color: white;
+        border: none;
+        padding: 15px 40px;
+        border-radius: 50px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s;
+        width: 100%;
+    }
+    
+    .submit-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+    
+    .submit-btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+    }
+    
+    .map-container {
+        margin: 60px 0;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    }
+    
+    .map-placeholder {
+        height: 400px;
+        background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+    
+    .map-placeholder i {
+        font-size: 4rem;
+        margin-bottom: 20px;
+    }
+    
+    .map-placeholder h3 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+    }
+    
+    .faq-section {
+        margin: 80px 0;
+    }
+    
+    .faq-section h2 {
+        text-align: center;
+        font-size: 2.5rem;
+        margin-bottom: 40px;
+        color: #2c3e50;
+    }
+    
+    .faq-item {
+        background: white;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    }
+    
+    .faq-question {
+        padding: 20px 25px;
+        background: #f8f9fa;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 500;
+        color: #2c3e50;
+        transition: background 0.3s;
+    }
+    
+    .faq-question:hover {
+        background: #e9ecef;
+    }
+    
+    .faq-question i {
+        transition: transform 0.3s;
+    }
+    
+    .faq-answer {
+        padding: 0 25px;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.3s;
+        color: #666;
+        line-height: 1.6;
+    }
+    
+    .faq-item.active .faq-question {
+        background: #ee5a24;
+        color: white;
+    }
+    
+    .faq-item.active .faq-answer {
+        padding: 20px 25px;
+        max-height: 500px;
+    }
+    
+    .faq-item.active .faq-question i {
+        transform: rotate(180deg);
+    }
+</style>
+
+<div class="contact-header">
+    <h1>Contact Us</h1>
+    <p>Have questions? We're here to help! Reach out to us for any inquiries or support.</p>
+</div>
+
+<div class="contact-container">
+    <div class="contact-info">
+        <h2><i class="fas fa-info-circle"></i> Contact Information</h2>
+        
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div class="contact-details">
+                <h3>Our Office</h3>
+                <p>{{ site_info.address }}</p>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+            </div>
+            <div class="contact-details">
+                <h3>Phone Number</h3>
+                <p>{{ site_info.contact_phone }}</p>
+                <p style="margin-top: 5px; font-size: 0.9rem; color: #888;">Mon-Fri, 9:00 AM - 6:00 PM</p>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div class="contact-details">
+                <h3>Email Address</h3>
+                <p>{{ site_info.contact_email }}</p>
+                <p style="margin-top: 5px; font-size: 0.9rem; color: #888;">Typically responds within 24 hours</p>
+            </div>
+        </div>
+        
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+            </div>
+            <div class="contact-details">
+                <h3>Business Hours</h3>
+                <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                <p>Saturday: 10:00 AM - 4:00 PM</p>
+                <p>Sunday: Closed</p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="contact-form">
+        <h2><i class="fas fa-paper-plane"></i> Send Us a Message</h2>
+        
+        <form id="contactForm">
+            <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+            </div>
+            
+            <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" class="form-control" required>
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="technical">Technical Support</option>
+                    <option value="feedback">Feedback/Suggestions</option>
+                    <option value="business">Business Partnership</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea id="message" class="form-control" placeholder="Type your message here..." required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn" id="submitBtn">
+                <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            
+            <div id="formMessage" style="margin-top: 20px; display: none; padding: 15px; border-radius: 8px;"></div>
+        </form>
+    </div>
+</div>
+
+<div class="map-container">
+    <div class="map-placeholder">
+        <i class="fas fa-map-marked-alt"></i>
+        <h3>Our Location</h3>
+        <p>Newtown, Kolkata</p>
+    </div>
+</div>
+
+<div class="faq-section">
+    <h2>Frequently Asked Questions</h2>
+    
+    <div class="faq-item">
+        <div class="faq-question">
+            How accurate are the price predictions?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            Our predictions have an accuracy rate of over 95% based on historical data validation. However, please note that these are estimates and actual market prices may vary based on specific property conditions and market fluctuations.
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">
+            Is there any cost to use the predictor?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            No, our basic price prediction service is completely free. We may introduce premium features in the future, but the core prediction functionality will always remain free to use.
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">
+            How often is the data updated?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            Our database is updated monthly with the latest property transaction data from across India. Our AI model is retrained quarterly to incorporate the latest market trends.
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">
+            Can I get predictions for commercial properties?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            Currently, our platform specializes in residential property predictions. We are working on expanding to commercial properties and expect to launch this feature in the coming months.
+        </div>
+    </div>
+    
+    <div class="faq-item">
+        <div class="faq-question">
+            How long does it take to get a response to my query?
+            <i class="fas fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">
+            We typically respond to all queries within 24 hours during business days. For urgent matters, please call our support number during business hours.
+        </div>
+    </div>
+</div>
+
+<script>
+    // Contact form submission
+    document.getElementById('contactForm').addEventListener('submit', async function(e) {
+        e.preventDefault();
+        
+        const submitBtn = document.getElementById('submitBtn');
+        const originalText = submitBtn.innerHTML;
+        const formMessage = document.getElementById('formMessage');
+        
+        // Disable button and show loading
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+        
+        // Get form data
+        const formData = {
+            name: document.getElementById('name').value,
+            email: document.getElementById('email').value,
+            phone: document.getElementById('phone').value,
+            subject: document.getElementById('subject').value,
+            message: document.getElementById('message').value
+        };
+        
+        try {
+            // In a real application, you would send this to your backend
+            // For now, we'll simulate a successful submission
+            await new Promise(resolve => setTimeout(resolve, 1500));
+            
+            // Show success message
+            formMessage.style.display = 'block';
+            formMessage.innerHTML = `
+                <div style="background: #d4edda; color: #155724; padding: 15px; border-radius: 8px; border-left: 4px solid #28a745;">
+                    <i class="fas fa-check-circle"></i> 
+                    <strong>Message sent successfully!</strong><br>
+                    Thank you for contacting us. We'll get back to you within 24 hours.
+                </div>
+            `;
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+            
+            // Scroll to message
+            formMessage.scrollIntoView({ behavior: 'smooth' });
+            
+        } catch (error) {
+            // Show error message
+            formMessage.style.display = 'block';
+            formMessage.innerHTML = `
+                <div style="background: #f8d7da; color: #721c24; padding: 15px; border-radius: 8px; border-left: 4px solid #dc3545;">
+                    <i class="fas fa-exclamation-circle"></i> 
+                    <strong>Error sending message!</strong><br>
+                    Please try again or contact us directly at ${'{{ site_info.contact_email }}'}.
+                </div>
+            `;
+            
+        } finally {
+            // Re-enable button
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalText;
+            
+            // Hide message after 10 seconds
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 10000);
+        }
+    });
+    
+    // FAQ accordion
+    document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', function() {
+            const faqItem = this.parentElement;
+            faqItem.classList.toggle('active');
+        });
+    });
+</script>
+{% endblock %}

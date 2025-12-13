@@ -1,0 +1,96 @@
+{
+  "states": [
+    "Maharashtra",
+    "Delhi",
+    "Karnataka",
+    "Tamil Nadu",
+    "Telangana",
+    "West Bengal",
+    "Gujarat",
+    "Rajasthan",
+    "Uttar Pradesh",
+    "Kerala"
+  ],
+  "cities_by_state": {
+    "Maharashtra": [
+      "Mumbai",
+      "Pune",
+      "Nagpur",
+      "Nashik"
+    ],
+    "Delhi": [
+      "New Delhi",
+      "Delhi NCR"
+    ],
+    "Karnataka": [
+      "Bengaluru",
+      "Mysuru",
+      "Hubli"
+    ],
+    "Tamil Nadu": [
+      "Chennai",
+      "Coimbatore",
+      "Madurai"
+    ],
+    "Telangana": [
+      "Hyderabad",
+      "Warangal"
+    ],
+    "West Bengal": [
+      "Kolkata",
+      "Howrah",
+      "Durgapur"
+    ],
+    "Gujarat": [
+      "Ahmedabad",
+      "Surat",
+      "Vadodara"
+    ],
+    "Rajasthan": [
+      "Jaipur",
+      "Udaipur",
+      "Jodhpur"
+    ],
+    "Uttar Pradesh": [
+      "Lucknow",
+      "Kanpur",
+      "Varanasi"
+    ],
+    "Kerala": [
+      "Kochi",
+      "Thiruvananthapuram",
+      "Kozhikode"
+    ]
+  },
+  "all_cities": [
+    "Mumbai",
+    "Pune",
+    "Nagpur",
+    "Nashik",
+    "New Delhi",
+    "Delhi NCR",
+    "Bengaluru",
+    "Mysuru",
+    "Hubli",
+    "Chennai",
+    "Coimbatore",
+    "Madurai",
+    "Hyderabad",
+    "Warangal",
+    "Kolkata",
+    "Howrah",
+    "Durgapur",
+    "Ahmedabad",
+    "Surat",
+    "Vadodara",
+    "Jaipur",
+    "Udaipur",
+    "Jodhpur",
+    "Lucknow",
+    "Kanpur",
+    "Varanasi",
+    "Kochi",
+    "Thiruvananthapuram",
+    "Kozhikode"
+  ]
+}
